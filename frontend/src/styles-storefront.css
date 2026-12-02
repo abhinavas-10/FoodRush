@@ -1,0 +1,207 @@
+﻿/* Storefront styles are scoped to customer shopping routes. */
+.fr-storefront, .fr-shop-page, .fr-store-header {
+  --shop-wine: #64120f;
+  --shop-ink: #39241c;
+  --shop-clay: #a63d22;
+  --shop-paper: #fffbf4;
+  --shop-cream: #f8efe3;
+  --shop-line: #e8d8c8;
+  --shop-display: Georgia, 'Times New Roman', serif;
+  color: var(--shop-ink);
+}
+.fr-storefront { background: var(--shop-cream); }
+.fr-container { width: min(1280px, calc(100% - clamp(28px, 7vw, 112px))); margin-inline: auto; }
+.fr-store-header { position: sticky; top: 0; z-index: 20; background: #fffaf2; border-bottom: 1px solid var(--shop-line); }
+.fr-store-bar { position: relative; min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.fr-wordmark { display: inline-flex; align-items: center; gap: 7px; color: var(--shop-wine); font: bold clamp(23px, 3vw, 33px)/1 var(--shop-display); letter-spacing: -.055em; text-decoration: none; white-space: nowrap; }
+.fr-wordmark span { display: grid; place-items: center; border-radius: 50%; background: var(--shop-wine); color: #fff6e7; width: 39px; height: 39px; }
+.fr-wordmark i { color: var(--shop-clay); font-style: normal; margin-left: -7px; }
+.fr-store-nav, .fr-store-actions { display: flex; align-items: center; gap: clamp(12px, 1.8vw, 28px); }
+.fr-store-nav a, .fr-store-nav button, .fr-signin { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; color: var(--shop-ink); text-decoration: none; font-size: 14px; font-weight: 700; white-space: nowrap; }
+.fr-store-nav button, .fr-toggle, .fr-text-link { border: 0; background: none; cursor: pointer; padding: 0; }
+.fr-store-nav a:hover, .fr-signin:hover, .fr-text-link:hover { color: var(--shop-clay); }
+.fr-bag { min-height: 44px; padding: 0 17px; border-radius: 100px; background: var(--shop-wine); color: #fff8ed; font-weight: 750; font-size: 14px; display: inline-flex; justify-content: center; align-items: center; gap: 8px; text-decoration: none; white-space: nowrap; }
+.fr-bag:hover { background: var(--shop-clay); color: white; }
+.fr-toggle { display: none; color: var(--shop-wine); }
+.fr-storefront :focus-visible, .fr-shop-page :focus-visible, .fr-store-header :focus-visible { outline: 3px solid #b94c2a; outline-offset: 3px; }
+
+.fr-hero { margin-top: clamp(16px, 3vw, 36px); display: grid; grid-template-columns: .94fr 1.06fr; overflow: hidden; border-radius: clamp(24px, 4vw, 48px); background: var(--shop-wine); }
+.fr-hero-copy { padding: clamp(27px, 5.2vw, 78px); align-self: center; color: #fff7ea; }
+.fr-kicker { display: inline-flex; align-items: center; gap: 7px; color: var(--shop-clay); font-size: 12px; font-weight: 800; letter-spacing: .12em; line-height: 1.4; text-transform: uppercase; }
+.fr-hero .fr-kicker { color: #ffc79f; }
+.fr-hero h1 { font: 700 clamp(48px, 6.2vw, 91px)/.96 var(--shop-display); letter-spacing: -.064em; margin: 20px 0; }
+.fr-hero h1 em { color: #ffc29e; font-weight: 500; }
+.fr-hero p { max-width: 36ch; line-height: 1.6; font-size: clamp(15px, 1.5vw, 18px); margin: 0 0 26px; color: #fff0df; }
+.fr-hero-media { display: grid; min-width: 0; min-height: clamp(365px, 43vw, 650px); background: #a6462e; }
+.fr-hero-media > * { grid-area: 1 / 1; }
+.fr-hero-media img, .fr-hero-media .food-image-fallback { width: 100%; height: 100%; object-fit: cover; object-position: center; min-height: 0; }
+.fr-search { display: flex; align-items: center; gap: 10px; padding: 6px 6px 6px 15px; background: #fffaf2; border-radius: 14px; color: var(--shop-wine); max-width: 450px; }
+.fr-search > svg { flex: none; }
+.fr-search input { flex: 1; min-width: 0; background: transparent; border: 0; color: var(--shop-ink); font: inherit; padding: 8px 0; }
+.fr-search input::placeholder { color: #795d50; }
+.fr-search button { display: grid; place-items: center; flex: none; width: 47px; height: 47px; border: 0; border-radius: 9px; color: white; background: var(--shop-clay); cursor: pointer; }
+.fr-search button:hover { background: var(--shop-wine); }
+
+.fr-section { padding-block: clamp(36px, 6vw, 79px); }
+.fr-section-heading { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 12px 22px; margin-bottom: 24px; }
+.fr-section-heading h2, .fr-offer h2 { margin: 7px 0 0; font: 700 clamp(33px, 4.6vw, 63px)/1 var(--shop-display); letter-spacing: -.052em; color: var(--shop-wine); }
+.fr-text-link { color: var(--shop-wine); display: inline-flex; align-items: center; gap: 7px; min-height: 44px; font-size: 14px; font-weight: 750; }
+.fr-cuisine-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(9px, 1.8vw, 24px); }
+.fr-cuisine { padding: 12px 9px; border: 1px solid var(--shop-line); background: var(--shop-paper); color: var(--shop-wine); border-radius: 22px; text-align: center; cursor: pointer; font: bold clamp(14px, 1.6vw, 20px)/1.15 var(--shop-display); }
+.fr-cuisine:hover, .fr-cuisine[aria-pressed=true] { border-color: var(--shop-clay); background: #f8decb; }
+.fr-cuisine img, .fr-cuisine .food-image-fallback { width: 100%; height: auto; aspect-ratio: 1; display: block; object-fit: cover; border-radius: 15px; }
+.fr-cuisine .food-image-fallback { display: grid; place-items: center; }
+.fr-cuisine > span:last-child { display: block; padding: 11px 0 2px; }
+
+.fr-discovery-band { background: #efe1d1; }
+.fr-result-count, .fr-preview { color: #694c3d; font-size: 14px; }
+.fr-preview { padding: 12px 15px; border-radius: 10px; background: #fff6eb; }
+.fr-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+.fr-filters button { min-height: 40px; padding: 0 15px; border: 1px solid #d7bda9; border-radius: 100px; background: var(--shop-paper); color: var(--shop-wine); font-size: 13px; font-weight: 700; cursor: pointer; }
+.fr-filters button[aria-pressed=true], .fr-filters button:hover { background: var(--shop-wine); color: white; border-color: var(--shop-wine); }
+.fr-restaurant-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2.1vw, 28px); }
+.fr-restaurant-card { min-width: 0; position: relative; background: var(--shop-paper); border-radius: 23px; box-shadow: 0 8px 20px #5b2b1510; }
+.fr-restaurant-photo { display: block; aspect-ratio: 1.64; overflow: hidden; border-radius: 23px 23px 0 0; background: #e4c8ab; }
+.fr-restaurant-photo > * { width: 100%; height: 100%; object-fit: cover; transition: transform .25s ease; }
+a.fr-restaurant-photo:hover > img { transform: scale(1.045); }
+.fr-favorite { position: absolute; top: 12px; right: 12px; display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--shop-line); border-radius: 50%; background: var(--shop-paper); color: var(--shop-wine); cursor: pointer; }
+.fr-favorite[aria-pressed=true], .fr-favorite:hover { background: var(--shop-wine); border-color: var(--shop-wine); color: #fff8ed; }
+.fr-restaurant-copy { padding: clamp(14px, 2vw, 23px); }
+.fr-restaurant-title { display: flex; align-items: start; justify-content: space-between; gap: 8px; }
+.fr-restaurant-title h3 { margin: 0; font: 700 clamp(20px, 2.2vw, 29px)/1.05 var(--shop-display); overflow-wrap: anywhere; }
+.fr-restaurant-title a { color: var(--shop-wine); text-decoration: none; }
+.fr-restaurant-title a:hover { text-decoration: underline; }
+.fr-restaurant-title > span { display: inline-flex; align-items: center; gap: 4px; background: #e9efdd; color: #34452b; padding: 5px 7px; border-radius: 8px; font-size: 13px; font-weight: 800; white-space: nowrap; }
+.fr-restaurant-copy p { color: #694c3d; font-size: 14px; line-height: 1.5; }
+.fr-restaurant-meta { display: flex; flex-wrap: wrap; gap: 7px 12px; border-top: 1px solid var(--shop-line); padding-top: 13px; color: #694c3d; font-size: 12px; }
+.fr-restaurant-meta span { display: inline-flex; align-items: center; gap: 4px; }
+.fr-card-skeleton { min-height: 290px; }
+.fr-storefront .recommendation-sections { width: min(1280px, calc(100% - clamp(28px, 7vw, 112px))); }
+.fr-storefront .recommendations .section-head h2 { color: var(--shop-wine); font: 700 clamp(29px, 4vw, 49px)/1.05 var(--shop-display); letter-spacing: -.045em; }
+.fr-storefront .recommendation-card { background: var(--shop-paper); border: 1px solid var(--shop-line); border-radius: 22px; }
+.fr-storefront .recommendation-card h3 { color: var(--shop-wine); font: 700 clamp(18px, 2vw, 24px)/1.15 var(--shop-display); }
+.fr-storefront .recommendation-card > div { padding-block: 17px; }
+.fr-storefront .recommendation-card small { color: #694c3d; }
+.fr-storefront .recommendation-card > a { display: block; aspect-ratio: 1.5; }
+.fr-storefront .recommendation-card > a > * { width: 100%; height: 100%; object-fit: cover; }
+.fr-offer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 17px; margin-block: 32px 55px; padding: clamp(22px, 5vw, 55px); background: #f5d6bd; border-radius: 28px; }
+.fr-offer p { line-height: 1.5; margin-bottom: 0; }
+.fr-store-footer { padding: 30px 0; background: var(--shop-wine); }
+.fr-store-footer .fr-container, .fr-store-footer nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; }
+.fr-store-footer a { color: #fff3e0; text-decoration: none; }
+
+@media (max-width: 1000px) {
+  .fr-toggle { display: grid; place-items: center; width: 44px; height: 44px; flex: none; }
+  .fr-store-nav { display: none; position: absolute; z-index: 2; inset: 100% 0 auto; background: var(--shop-paper); border: 1px solid var(--shop-line); border-radius: 0 0 18px 18px; box-shadow: 0 16px 24px #58241416; padding: 10px 16px; }
+  .fr-store-nav.is-open { display: grid; gap: 0; }
+  .fr-store-nav > * { border-bottom: 1px solid var(--shop-line); }
+  .fr-hero h1 { font-size: clamp(43px, 7vw, 69px); }
+}
+@media (max-width: 760px) {
+  .fr-hero { grid-template-columns: 1fr; }
+  .fr-hero-copy { padding: clamp(24px, 6vw, 46px); }
+  .fr-hero h1 { font-size: clamp(42px, 9.8vw, 72px); }
+  .fr-desktop-break { display: none; }
+  .fr-hero-media { min-height: 0; aspect-ratio: 1.44; }
+  .fr-cuisine-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .fr-restaurant-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 480px) {
+  .fr-store-bar { min-height: 64px; gap: 5px; }
+  .fr-store-actions { gap: 6px; }
+  .fr-store-actions .fr-bag { padding-inline: 10px; }
+  .fr-store-actions .fr-bag span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .fr-wordmark span { width: 29px; height: 29px; }
+  .fr-signin { font-size: 12px; }
+  .fr-restaurant-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fr-restaurant-photo > * { transition: none; }
+}
+
+.fr-hero-media { position: relative; }
+.fr-hero-media > * { position: absolute; inset: 0; }
+.fr-shop-page .back-link { min-height: 44px; color: var(--shop-wine); font-size: 14px; font-weight: 700; margin-block: 14px; }
+.fr-shop-page .restaurant-hero { grid-template-columns: 1fr 1fr; gap: 0; background: var(--shop-wine); border-radius: 30px; overflow: hidden; margin: 0 0 34px; }
+.fr-menu-hero-copy { padding: clamp(24px, 4vw, 60px); align-self: center; color: #fff6e7; }
+.fr-menu-hero-copy .fr-kicker { color: #ffc79f; }
+.fr-shop-page .fr-menu-hero-copy h1 { color: #fff6e7; font: 700 clamp(36px, 5.5vw, 73px)/1 var(--shop-display); letter-spacing: -.055em; overflow-wrap: anywhere; }
+.fr-shop-page .fr-menu-hero-copy p { color: #fff0df; font-size: 16px; }
+.fr-shop-page .restaurant-facts { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 17px; }
+.fr-shop-page .restaurant-facts span { padding: 7px 10px; border: 1px solid #ffffff55; border-radius: 30px; color: #fff6e7; font-size: 13px; }
+.fr-menu-hero-image { position: relative; min-height: 320px; align-self: stretch; background: #a6462e; }
+.fr-menu-hero-image > * { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.fr-shop-page .menu-heading { align-items: center; flex-wrap: wrap; gap: 10px; }
+.fr-shop-page .menu-heading h2, .fr-shop-page .page-title h1 { font: bold clamp(36px, 5.5vw, 70px)/1.04 var(--shop-display); letter-spacing: -.05em; color: var(--shop-wine); }
+.fr-shop-page .menu-category { border-color: var(--shop-line); }
+.fr-shop-page .menu-category > h3 { font: bold clamp(23px, 3vw, 36px)/1.1 var(--shop-display); color: var(--shop-wine); margin-bottom: 18px; }
+.fr-menu-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2vw, 25px); }
+.fr-shop-page .menu-item { display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 0; overflow: hidden; background: var(--shop-paper); border: 1px solid var(--shop-line); border-radius: 22px; min-width: 0; }
+.fr-menu-photo { aspect-ratio: 1.7; overflow: hidden; background: #ead1ba; }
+.fr-menu-photo > * { width: 100%; height: 100%; object-fit: cover; }
+.fr-shop-page .menu-item-copy { flex: 1; padding: 18px 18px 12px; min-width: 0; }
+.fr-shop-page .menu-item h4 { font: bold clamp(20px, 2.4vw, 28px)/1.12 var(--shop-display); color: var(--shop-wine); overflow-wrap: anywhere; }
+.fr-shop-page .menu-item-copy > p { font-size: 14px; color: #684f41; }
+.fr-shop-page .choice-group { padding: 6px 10px; margin-top: 14px; border: 1px solid var(--shop-line); border-radius: 10px; min-width: 0; }
+.fr-shop-page .choice-group legend, .fr-shop-page .choice-group label, .fr-shop-page .choice-group label span { color: #654639; font-size: 13px; }
+.fr-shop-page .choice-group label { min-height: 36px; overflow-wrap: anywhere; }
+.fr-shop-page .choice-group input { width: 17px; height: 17px; flex: none; accent-color: var(--shop-wine); }
+.fr-diet { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; color: #38552f; }
+.fr-menu-price { padding: 12px 17px 15px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; color: var(--shop-wine); font-size: 16px; }
+.fr-menu-price del { color: #785e52; font-weight: 400; font-size: .85em; }
+.fr-shop-page .add-menu { display: inline-flex; align-items: center; justify-content: center; gap: 6px; width: auto; height: auto; min-height: 44px; padding: 0 14px; border: 0; border-radius: 100px; color: #fff7e7; background: var(--shop-wine); font-weight: 750; }
+.fr-shop-page .add-menu:hover { background: var(--shop-clay); }
+.fr-shop-page .add-menu:disabled { opacity: .65; cursor: wait; }
+
+.fr-shop-page .page-title { margin-bottom: 18px; }
+.fr-shop-page .page-title p { font-size: 16px; color: #684f41; }
+.fr-shop-page .checkout-steps { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; background: #f0dfce; border-radius: 14px; padding: 12px; margin-bottom: 21px; font-size: 13px; color: #6b493c; }
+.fr-shop-page .checkout-steps span { padding: 6px 8px; white-space: normal; }
+.fr-shop-page .checkout-steps .current { color: #fff7e9; background: var(--shop-wine); border-radius: 7px; }
+.fr-shop-page .cart-layout { grid-template-columns: minmax(0, 1fr) minmax(330px, .87fr); gap: clamp(16px, 3vw, 36px); }
+.fr-shop-page .cart-lines, .fr-shop-page .checkout-box, .fr-shop-page .cart-empty { background: var(--shop-paper); border: 1px solid var(--shop-line); border-radius: 25px; box-shadow: 0 8px 25px #5b2b150f; }
+.fr-shop-page .checkout-box { padding: clamp(17px, 3vw, 31px); }
+.fr-checkout-title { color: var(--shop-wine); font: bold clamp(23px, 3vw, 32px)/1.1 var(--shop-display); margin: 0 0 12px; }
+.fr-shop-page .cart-lines > .fr-checkout-title { margin: 20px 20px 4px; }
+.fr-shop-page .cart-line { grid-template-columns: 68px minmax(0, 1fr) auto 40px; gap: 10px; padding: 16px; border-color: var(--shop-line); }
+.fr-shop-page .cart-line .fr-cart-photo { width: 68px; height: 66px; object-fit: cover; border-radius: 12px; }
+.fr-shop-page .cart-line h2 { font: bold clamp(17px, 2vw, 23px)/1.1 var(--shop-display); color: var(--shop-wine); overflow-wrap: anywhere; }
+.fr-shop-page .cart-line-details p, .fr-shop-page .cart-line-details strong, .fr-shop-page .clear-cart, .fr-shop-page .bill, .fr-shop-page .cod-note, .fr-shop-page .cod-note span { color: #684f41; font-size: 13px; }
+.fr-shop-page .clear-cart { min-height: 44px; }
+.fr-shop-page .quantity { border-radius: 100px; border-color: var(--shop-line); padding: 2px; gap: 2px; font-size: 14px; }
+.fr-shop-page .quantity button, .fr-shop-page .remove-line { width: 39px; height: 39px; color: var(--shop-wine); }
+.fr-shop-page .quantity button:hover, .fr-shop-page .remove-line:hover { border-radius: 50%; background: #f7e6d6; }
+.fr-shop-page .checkout-box form { display: grid; gap: 14px; }
+.fr-shop-page .checkout-box label, .fr-shop-page .checkout-box legend, .fr-shop-page .checkout-box small { font-size: 13px; color: #573c30; }
+.fr-shop-page .checkout-box label { min-width: 0; }
+.fr-shop-page .checkout-box :is(select, textarea, input:not([type=radio])) { width: 100%; min-width: 0; padding: 9px 10px; min-height: 43px; border: 1px solid #dac3b3; border-radius: 10px; background: white; font-size: 14px; color: var(--shop-ink); }
+.fr-shop-page .checkout-box button[type=button] { min-height: 44px; color: var(--shop-wine); border-radius: 9px; font-size: 13px; }
+.fr-shop-page .checkout-box .location-consent-button { justify-content: center; }
+.fr-shop-page .payment-methods { border-radius: 12px; border-color: var(--shop-line); min-width: 0; }
+.fr-shop-page .payment-methods input { accent-color: var(--shop-wine); }
+.fr-shop-page .bill { margin: 0; padding: 16px; border-radius: 13px; background: #f4e8da; }
+.fr-shop-page .bill strong, .fr-shop-page .bill .bill-total { color: var(--shop-wine); }
+.fr-shop-page .checkout-button { margin-top: 0; min-height: 48px; padding-inline: 17px; border-radius: 100px; background: var(--shop-wine); font-size: 15px; font-weight: 750; }
+.fr-shop-page .checkout-button:hover { background: var(--shop-clay); }
+.fr-shop-page .form-error, .fr-shop-page .form-success { font-size: 14px; }
+.fr-shop-page .cart-empty h1 { color: var(--shop-wine); font: bold clamp(30px, 5vw, 54px)/1.05 var(--shop-display); letter-spacing: -.04em; }
+.fr-shop-page .cart-empty p { font-size: 16px; }
+.fr-store-header .notification-trigger { min-width: 44px; min-height: 44px; }
+.fr-store-header .notification-popover { max-width: calc(100vw - 24px); }
+
+@media (max-width: 900px) {
+  .fr-menu-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .fr-shop-page .restaurant-hero, .fr-shop-page .cart-layout { grid-template-columns: minmax(0, 1fr); }
+  .fr-menu-hero-image { min-height: 0; aspect-ratio: 1.75; }
+  .fr-shop-page .checkout-box { order: initial; }
+}
+@media (max-width: 480px) {
+  .fr-menu-grid { grid-template-columns: minmax(0, 1fr); }
+  .fr-shop-page .cart-line { grid-template-columns: 54px minmax(0, 1fr) auto; gap: 8px; padding: 12px; }
+  .fr-shop-page .cart-line .fr-cart-photo { width: 54px; height: 54px; }
+  .fr-shop-page .quantity { grid-column: 2; justify-self: start; }
+  .fr-shop-page .remove-line { grid-column: 3; grid-row: 1; }
+  .fr-store-header .notification-popover { position: fixed; right: 12px; top: 64px; }
+}

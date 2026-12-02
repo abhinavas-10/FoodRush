@@ -1,0 +1,536 @@
+{
+  "dishes": {
+    "Paneer tikka": {
+      "image": "/images/editorial/paneer-tikka.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Chicken tikka": {
+      "image": "/images/editorial/chicken-tikka.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Tandoori mushroom": {
+      "image": "/images/editorial/tandoori-mushroom.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Aloo chaat": {
+      "image": "/images/editorial/aloo-chaat.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Butter chicken": {
+      "image": "/images/editorial/butter-chicken.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Palak paneer": {
+      "image": "/images/editorial/palak-paneer.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Chana masala": {
+      "image": "/images/editorial/chana-masala.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Dal tadka": {
+      "image": "/images/editorial/dal-tadka.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Jeera rice": {
+      "image": "/images/dishes/jeera-rice.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Garlic naan": {
+      "image": "/images/dishes/garlic-naan.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Cucumber raita": {
+      "image": "/images/dishes/cucumber-raita.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Mango lassi": {
+      "image": "/images/dishes/mango-lassi.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Appam pair": {
+      "image": "/images/dishes/appam-pair.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Puttu and kadala": {
+      "image": "/images/dishes/puttu-and-kadala-v2.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Banana fritters": {
+      "image": "/images/dishes/banana-fritters.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Egg roast": {
+      "image": "/images/dishes/egg-roast.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Kerala fish curry": {
+      "image": "/images/dishes/kerala-fish-curry.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Chicken pepper roast": {
+      "image": "/images/dishes/chicken-pepper-roast.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Avial": {
+      "image": "/images/dishes/avial.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Vegetable stew": {
+      "image": "/images/dishes/vegetable-stew-v2.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Matta rice": {
+      "image": "/images/dishes/matta-rice.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Malabar parotta": {
+      "image": "/images/dishes/malabar-parotta.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Coconut thoran": {
+      "image": "/images/dishes/coconut-thoran.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Palada payasam": {
+      "image": "/images/dishes/palada-payasam.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Vegetable wontons": {
+      "image": "/images/dishes/vegetable-wontons.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Chicken dumplings": {
+      "image": "/images/editorial/dumplings.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Chilli cottage cheese": {
+      "image": "/images/dishes/chilli-cottage-cheese.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Sesame cucumber": {
+      "image": "/images/dishes/sesame-cucumber.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Kung pao chicken": {
+      "image": "/images/dishes/kung-pao-chicken.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Garlic tofu": {
+      "image": "/images/dishes/garlic-tofu.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Black pepper mushrooms": {
+      "image": "/images/dishes/black-pepper-mushrooms.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Ginger fish": {
+      "image": "/images/dishes/ginger-fish.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Vegetable fried rice": {
+      "image": "/images/dishes/vegetable-fried-rice.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Egg fried rice": {
+      "image": "/images/dishes/egg-fried-rice.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Hakka noodles": {
+      "image": "/images/editorial/noodles.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Chicken chilli noodles": {
+      "image": "/images/dishes/chicken-chilli-noodles.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Tomato bruschetta": {
+      "image": "/images/dishes/tomato-bruschetta.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Roasted potato wedges": {
+      "image": "/images/dishes/roasted-potato-wedges.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Caprese salad": {
+      "image": "/images/dishes/caprese-salad.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Mushroom crostini": {
+      "image": "/images/dishes/mushroom-crostini.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Margherita pizza": {
+      "image": "/images/editorial/pizza.jpg",
+      "original": "https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=720&q=82"
+    },
+    "Garden pizza": {
+      "image": "/images/dishes/garden-pizza.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Chicken pesto pizza": {
+      "image": "/images/dishes/chicken-pesto-pizza.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Garlic flatbread": {
+      "image": "/images/dishes/garlic-flatbread.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Penne arrabbiata": {
+      "image": "/images/dishes/penne-arrabbiata.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Mushroom linguine": {
+      "image": "/images/dishes/mushroom-linguine.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Chicken ragu pasta": {
+      "image": "/images/dishes/chicken-ragu-pasta.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Chocolate panna cotta": {
+      "image": "/images/editorial/dessert.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Classic smash burger": {
+      "image": "/images/editorial/burger.jpg",
+      "original": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=720&q=82"
+    },
+    "Crispy garden burger": {
+      "image": "/images/dishes/crispy-garden-burger.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Spiced chicken burger": {
+      "image": "/images/dishes/spiced-chicken-burger.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Mushroom melt": {
+      "image": "/images/dishes/mushroom-melt-v2.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Sea salt fries": {
+      "image": "/images/dishes/sea-salt-fries.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Paprika wedges": {
+      "image": "/images/dishes/paprika-wedges.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Crunchy slaw": {
+      "image": "/images/dishes/crunchy-slaw.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Cheddar fries": {
+      "image": "/images/dishes/cheddar-fries.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Lime soda": {
+      "image": "/images/dishes/lime-soda.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Cold brew": {
+      "image": "/images/dishes/cold-brew.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Chocolate shake": {
+      "image": "/images/dishes/chocolate-shake.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Salted caramel sundae": {
+      "image": "/images/dishes/salted-caramel-sundae.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Avocado maki": {
+      "image": "/images/dishes/avocado-maki.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Cucumber maki": {
+      "image": "/images/dishes/cucumber-maki.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Salmon maki": {
+      "image": "/images/dishes/salmon-maki.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Salted edamame": {
+      "image": "/images/dishes/salted-edamame.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Salmon poke bowl": {
+      "image": "/images/dishes/salmon-poke-bowl.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Teriyaki chicken bowl": {
+      "image": "/images/dishes/teriyaki-chicken-bowl.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Sesame tofu bowl": {
+      "image": "/images/dishes/sesame-tofu-bowl.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Mushroom donburi": {
+      "image": "/images/dishes/mushroom-donburi.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Ginger soba": {
+      "image": "/images/dishes/ginger-soba.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Chicken udon": {
+      "image": "/images/dishes/chicken-udon.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Cabbage sesame salad": {
+      "image": "/images/dishes/cabbage-sesame-salad.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Miso soup": {
+      "image": "/images/dishes/miso-soup.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Masala dosa": {
+      "image": "/images/editorial/dosa.jpg",
+      "original": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=720&q=82"
+    },
+    "Onion dosa": {
+      "image": "/images/dishes/onion-dosa.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Ghee roast dosa": {
+      "image": "/images/dishes/ghee-roast-dosa.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Podi dosa": {
+      "image": "/images/dishes/podi-dosa.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Ghee podi idli": {
+      "image": "/images/dishes/ghee-podi-idli.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Idli and sambar": {
+      "image": "/images/dishes/idli-and-sambar.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Medu vada": {
+      "image": "/images/dishes/medu-vada.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Vegetable uttapam": {
+      "image": "/images/dishes/vegetable-uttapam.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Lemon rice": {
+      "image": "/images/dishes/lemon-rice.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Curd rice": {
+      "image": "/images/dishes/curd-rice.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Ven pongal": {
+      "image": "/images/dishes/ven-pongal.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Filter coffee": {
+      "image": "/images/dishes/filter-coffee.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Avocado crunch salad": {
+      "image": "/images/dishes/avocado-crunch-salad.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Beet and feta salad": {
+      "image": "/images/dishes/beet-and-feta-salad.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Herbed chickpea salad": {
+      "image": "/images/dishes/herbed-chickpea-salad.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Grilled chicken salad": {
+      "image": "/images/dishes/grilled-chicken-salad.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Harvest grain bowl": {
+      "image": "/images/dishes/harvest-grain-bowl.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Lemon tofu bowl": {
+      "image": "/images/dishes/lemon-tofu-bowl.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Smoky lentil bowl": {
+      "image": "/images/dishes/smoky-lentil-bowl.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Yogurt chicken bowl": {
+      "image": "/images/dishes/yogurt-chicken-bowl.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Hummus and vegetables": {
+      "image": "/images/dishes/hummus-and-vegetables.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Tomato soup": {
+      "image": "/images/dishes/tomato-soup.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Apple yogurt cup": {
+      "image": "/images/dishes/apple-yogurt-cup.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Ginger lemonade": {
+      "image": "/images/dishes/ginger-lemonade.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Black bean tacos": {
+      "image": "/images/dishes/black-bean-tacos.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Grilled chicken tacos": {
+      "image": "/images/dishes/grilled-chicken-tacos.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Mushroom tacos": {
+      "image": "/images/dishes/mushroom-tacos.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Paneer tacos": {
+      "image": "/images/dishes/paneer-tacos.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Veg burrito bowl": {
+      "image": "/images/dishes/veg-burrito-bowl.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Chicken burrito": {
+      "image": "/images/dishes/chicken-burrito.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Sweet potato bowl": {
+      "image": "/images/dishes/sweet-potato-bowl.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Cheese quesadilla": {
+      "image": "/images/dishes/cheese-quesadilla.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Guacamole and chips": {
+      "image": "/images/dishes/guacamole-and-chips.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Roasted corn cup": {
+      "image": "/images/dishes/roasted-corn-cup.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Tomato salsa": {
+      "image": "/images/dishes/tomato-salsa.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Cinnamon churros": {
+      "image": "/images/dishes/cinnamon-churros.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Amritsari fish": {
+      "image": "/images/dishes/amritsari-fish.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Punjabi samosas": {
+      "image": "/images/dishes/punjabi-samosas.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Dahi papdi chaat": {
+      "image": "/images/dishes/dahi-papdi-chaat.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Tandoori cauliflower": {
+      "image": "/images/dishes/tandoori-cauliflower.jpg",
+      "original": "/images/demo/starter.svg"
+    },
+    "Sarson ka saag": {
+      "image": "/images/dishes/sarson-ka-saag.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Rajma masala": {
+      "image": "/images/dishes/rajma-masala.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Kadai paneer": {
+      "image": "/images/dishes/kadai-paneer.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Punjabi chicken curry": {
+      "image": "/images/dishes/punjabi-chicken-curry.jpg",
+      "original": "/images/demo/main.svg"
+    },
+    "Makki roti": {
+      "image": "/images/dishes/makki-roti.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Amritsari kulcha": {
+      "image": "/images/dishes/amritsari-kulcha.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Phirni": {
+      "image": "/images/dishes/phirni.jpg",
+      "original": "/images/demo/side.svg"
+    },
+    "Sweet saffron lassi": {
+      "image": "/images/dishes/sweet-saffron-lassi.jpg",
+      "original": "/images/demo/side.svg"
+    }
+  },
+  "restaurants": {
+    "mango-tree-kitchen": {
+      "name": "Mango Tree Kitchen",
+      "image": "/images/editorial/butter-chicken.jpg",
+      "original": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=1000&q=82"
+    },
+    "pepper-coast-kitchen": {
+      "name": "Pepper Coast Kitchen",
+      "image": "/images/dishes/kerala-fish-curry.jpg",
+      "original": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=1000&q=82"
+    },
+    "lantern-wok": {
+      "name": "Lantern Wok",
+      "image": "/images/editorial/dumplings.jpg",
+      "original": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1000&q=82"
+    },
+    "little-napoli": {
+      "name": "Little Napoli",
+      "image": "/images/editorial/pizza.jpg",
+      "original": "https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=1000&q=82"
+    },
+    "bun-and-beyond": {
+      "name": "Bun & Beyond",
+      "image": "/images/editorial/burger.jpg",
+      "original": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1000&q=82"
+    },
+    "sora-sushi-bar": {
+      "name": "Sora Sushi Bar",
+      "image": "/images/dishes/salmon-maki.jpg",
+      "original": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=1000&q=82"
+    },
+    "the-dosa-room": {
+      "name": "The Dosa Room",
+      "image": "/images/editorial/dosa.jpg",
+      "original": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=1000&q=82"
+    },
+    "greenhouse-salads": {
+      "name": "Greenhouse Salads",
+      "image": "/images/dishes/avocado-crunch-salad.jpg",
+      "original": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=82"
+    },
+    "mesa-lime": {
+      "name": "Mesa Lime",
+      "image": "/images/dishes/black-bean-tacos.jpg",
+      "original": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=1000&q=82"
+    },
+    "ember-and-tandoor": {
+      "name": "Ember & Tandoor",
+      "image": "/images/editorial/paneer-tikka.jpg",
+      "original": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=1000&q=82"
+    }
+  }
+}

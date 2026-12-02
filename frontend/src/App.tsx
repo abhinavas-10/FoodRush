@@ -1,26 +1,38 @@
-import { useEffect, useState } from 'react'
-import { ArrowRight, Bike, Clock3, Heart, MapPin, Search, Sparkles, Star } from 'lucide-react'
-import { getRestaurants } from './lib/api'
-import type { Restaurant } from './types'
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
+import { lazy, Suspense } from 'react'
+import { AuthProvider } from './auth/AuthContext'
+import ProtectedRoute from './components/ProtectedRoute'
+import BrowsePage from './BrowsePage'
+import RoleRoute from './components/RoleRoute'
+import DashboardShell from './components/DashboardShell'
+const AuthPage=lazy(()=>import('./pages/AuthPage'))
+const CartPage=lazy(()=>import('./pages/CartPage'))
+const OrdersPage=lazy(()=>import('./pages/OrdersPage'))
+const RestaurantPage=lazy(()=>import('./pages/RestaurantPage'))
+const OwnerDashboard=lazy(()=>import('./pages/OwnerDashboard'))
+const PartnerDashboard=lazy(()=>import('./pages/PartnerDashboard'))
+const AdminDashboard=lazy(()=>import('./pages/AdminDashboard'))
+const PaymentResultPage=lazy(()=>import('./pages/PaymentResultPage'))
+const FavoritesPage=lazy(()=>import('./pages/FavoritesPage'))
+const CustomerAccountPage=lazy(()=>import('./pages/CustomerAccountPage'))
 
-const samples: Restaurant[] = [
-  {id:1,name:'Mango Tree Kitchen',slug:'mango-tree-kitchen',description:'Comforting regional plates with a bright, modern twist.',address:'Indiranagar, Bengaluru',cuisine:'Indian',image_url:'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=1200',rating:'4.8',delivery_minutes:25,delivery_fee:'25.00'},
-  {id:2,name:'Little Napoli',slug:'little-napoli',description:'Hand-stretched pizzas and pasta, made for sharing.',address:'Koramangala, Bengaluru',cuisine:'Italian',image_url:'https://images.unsplash.com/photo-1579751626657-72bc17010498?w=1200',rating:'4.7',delivery_minutes:30,delivery_fee:'25.00'},
-  {id:3,name:'Bun & Beyond',slug:'bun-and-beyond',description:'Big, juicy burgers with a little extra crunch.',address:'Indiranagar, Bengaluru',cuisine:'Burgers',image_url:'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1200',rating:'4.6',delivery_minutes:22,delivery_fee:'25.00'},
-  {id:4,name:'Sora Sushi Bar',slug:'sora-sushi-bar',description:'Fresh rolls, rice bowls and delicate Japanese comfort food.',address:'Whitefield, Bengaluru',cuisine:'Japanese',image_url:'https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=1200',rating:'4.9',delivery_minutes:35,delivery_fee:'25.00'},
-  {id:5,name:'The Dosa Room',slug:'the-dosa-room',description:'Crisp dosas, slow sambar and strong filter coffee.',address:'Jayanagar, Bengaluru',cuisine:'South Indian',image_url:'https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=1200',rating:'4.7',delivery_minutes:20,delivery_fee:'25.00'},
-  {id:6,name:'Greenhouse Salads',slug:'greenhouse-salads',description:'Fresh bowls, thoughtful ingredients, feel-good lunches.',address:'HSR Layout, Bengaluru',cuisine:'Healthy',image_url:'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1200',rating:'4.5',delivery_minutes:28,delivery_fee:'25.00'}
-]
-const cuisines = ['All','Indian','Italian','Burgers','Japanese','South Indian','Healthy']
 export default function App() {
-  const [restaurants,setRestaurants]=useState(samples),[cuisine,setCuisine]=useState('All'),[search,setSearch]=useState(''),[loading,setLoading]=useState(false),[apiDown,setApiDown]=useState(false),[saved,setSaved]=useState<string[]>([])
-  useEffect(()=>{let alive=true;const id=window.setTimeout(async()=>{setLoading(true);try{const data=await getRestaurants(search,cuisine);if(alive){setRestaurants(data);setApiDown(false)}}catch{if(alive){setRestaurants(samples);setApiDown(true)}}finally{if(alive)setLoading(false)}},180);return()=>{alive=false;clearTimeout(id)}},[search,cuisine])
-  const visible=restaurants.filter(r=>(cuisine==='All'||r.cuisine.toLowerCase()===cuisine.toLowerCase())&&`${r.name} ${r.cuisine} ${r.description}`.toLowerCase().includes(search.toLowerCase()))
-  return <div className="shell"><div className="announcement"><span><Sparkles size={13}/> GOOD FOOD, ON ITS WAY</span><span>Made for your neighbourhood <b>✳</b></span></div><header><a className="logo" href="#home"><span className="logo-icon">✳</span>food<span>rush</span><i>.</i></a><button className="location"><MapPin size={15}/><span><small>DELIVERING TO</small><b>Indiranagar, Bengaluru</b></span><span>⌄</span></button><nav><a className="active" href="#discover">Discover</a><a href="#offers">Collections</a><a href="#offers">Offers</a></nav><button className="account">R <span>⌄</span></button></header>
-    <main id="home"><section className="hero wrap"><div className="hero-copy"><small className="eyebrow">— &nbsp; A BETTER KIND OF TAKEOUT</small><h1>Good food,<br/><em>good mood.</em></h1><p>The neighbourhood favourites you’ll think about tomorrow. All just around the corner.</p><label className="search"><Search size={18}/><input aria-label="Search restaurants" placeholder="Craving something in particular?" value={search} onChange={e=>setSearch(e.target.value)}/><kbd>↵</kbd></label><div className="subline"><Bike size={15}/> Fresh from your neighbourhood. <b>·</b> Right to your door.</div></div><div className="hero-art"><div className="food-ring"/><img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=1000&auto=format&fit=crop&q=85" alt="A freshly made colourful meal"/><span className="round-note">✳<br/>something<br/>good is<br/><em>close by</em></span><span className="seal">GOOD · LOCAL · DELICIOUS · <b>♥</b></span><small className="caption">● &nbsp;YOUR NEXT FAVOURITE IS NEARBY</small></div><div className="side-note">01 — 06<br/><span>────────</span><br/>MADE WITH A<br/>LITTLE MORE LOVE ♥</div></section>
-    <div className="ticker"><div>{Array.from({length:4},(_,i)=><span key={i}>LOCAL IS LOVELY &nbsp; ✳ &nbsp; FRESHLY FOUND &nbsp; ✳ &nbsp; GOOD MOOD FOOD &nbsp; ✳ &nbsp; MADE FOR HERE &nbsp; ✳ &nbsp;</span>)}</div></div>
-    <section className="discovery wrap" id="discover"><div className="section-head"><div><small className="eyebrow">— &nbsp; AROUND THE CORNER</small><h2>Find your <em>kind</em> of good.</h2><p>A few local favourites to get things started.</p></div><a href="#restaurants">See all restaurants <ArrowRight size={15}/></a></div><div className="chips">{cuisines.map((c,i)=><button onClick={()=>setCuisine(c)} className={c===cuisine?'chosen':''} key={c}>{i===0?'✳':<span>{['','◉','◒','≈','◌','✿'][i-1]}</span>} {c}</button>)}</div><div className="meta">SHOWING <b>{loading?'···':String(visible.length).padStart(2,'0')}</b> LOCAL SPOTS <span>Sort: <b>Recommended</b>　⌄</span></div><div className="grid" id="restaurants">{loading?Array.from({length:6},(_,i)=><div className="skeleton" key={i}/>):visible.map((r,i)=><article className="card" key={r.id}><button className="photo" aria-label={`View ${r.name}`}><img src={r.image_url} alt="" loading={i>2?'lazy':'eager'}/><span className="tag">{i%3===0?'LOCAL LOVE ✳':'GOOD PICK ✳'}</span></button><button className={`heart ${saved.includes(r.slug)?'saved':''}`} aria-label="Save restaurant" onClick={()=>setSaved(v=>v.includes(r.slug)?v.filter(x=>x!==r.slug):[...v,r.slug])}><Heart size={17} fill={saved.includes(r.slug)?'currentColor':'none'}/></button><div className="card-info"><div className="title"><h3>{r.name}</h3><b><Star size={12} fill="currentColor"/> {Number(r.rating).toFixed(1)}</b></div><p>{r.description}</p><div className="details">{r.cuisine} <i>·</i> <Clock3 size={12}/> {r.delivery_minutes} min <i>·</i> ₹{Math.round(Number(r.delivery_fee))} delivery</div></div></article>)}</div>{!loading&&!visible.length&&<div className="empty"><span>✳</span><h3>No bites found just yet.</h3><p>Try another search or peek at all the local favourites.</p><button onClick={()=>{setCuisine('All');setSearch('')}}>Show me everything →</button></div>}{apiDown&&<div className="api-note">● &nbsp;Showing local preview spots. Start the API to load live data.</div>}<div className="caught">✳　 You’re all caught up. The neighbourhood’s in good hands.　 ✳</div></section>
-    <section className="offer wrap" id="offers"><small className="eyebrow">— &nbsp; A LITTLE EXTRA</small><h2>Good things <em>come</em><br/>to those who order.</h2><div className="offer-card"><div><small>✳ &nbsp;YOUR FIRST BITE</small><h3>A little off<br/>the top.</h3><p>Take ₹150 off your first order over ₹399.</p><button>See what’s inside ↗</button></div><div className="offer-graphic"><span>✳</span><b>♥</b><small>A LITTLE<br/>SOMETHING<br/>FROM US</small></div><aside><small>A LITTLE GIFT FOR YOU</small><strong>FIRSTBITE</strong><button>USE THIS CODE ↗</button></aside></div></section>
-    <section className="promise"><div className="wrap promise-grid"><div><small>✳　THE FOODRUSH FEELING</small><p>More than delivery.<br/><em>A little bit of lovely.</em></p></div><div><b>01</b><span>♧<strong>Local, always</strong><small>Your neighbourhood,<br/>on your plate.</small></span></div><div><b>02</b><span>♧<strong>Handled with care</strong><small>Good food. A gentle<br/>ride to your door.</small></span></div><div><b>03</b><span>✳<strong>Joy in the details</strong><small>The little things<br/>taste like a lot.</small></span></div></div></section></main>
-    <footer><div className="wrap footer"><div><a className="logo" href="#home"><span className="logo-icon">✳</span>food<span>rush</span><i>.</i></a><p>Good food has a way of<br/>making everything better.</p><small>MADE WITH A LITTLE ♥ IN INDIA</small></div><div><b>THE GOOD STUFF</b><a href="#discover">Find a restaurant</a><a href="#offers">A little extra</a><a href="#discover">Our feeling</a></div><div><b>HERE TO HELP</b><a href="#help">Say hello ↗</a><a href="#help">The how-it-works</a><a href="#help">FAQs, probably</a></div><div><b>A NOTE FROM US</b><p>Good food travels.<br/><em>So does good feeling.</em></p><small>© FOODRUSH 2025</small></div></div><div className="wrap foot-bottom">DELIVERED WITH A LITTLE MORE LOVE.<span>Privacy　　Terms　　INDIA ✳ MADE FOR HERE</span></div></footer></div>
+  return <BrowserRouter><AuthProvider><Suspense fallback={<main className="page-state"><div className="page-spinner"/><p>Loading your FoodRush workspace…</p></main>}><Routes>
+    <Route path="/" element={<BrowsePage/>}/>
+    <Route path="/login" element={<AuthPage mode="login"/>}/>
+    <Route path="/register" element={<AuthPage mode="register"/>}/>
+    <Route path="/restaurants/:slug" element={<RestaurantPage/>}/>
+    <Route element={<ProtectedRoute/>}><Route path="/payments/:id/:outcome" element={<PaymentResultPage/>}/></Route>
+    <Route element={<RoleRoute roles={['restaurant_owner','owner']}/> }><Route element={<DashboardShell kind="owner"/>}><Route path="/owner" element={<OwnerDashboard/>}/></Route></Route>
+    <Route element={<RoleRoute roles={['delivery_partner','partner']}/> }><Route element={<DashboardShell kind="partner"/>}><Route path="/partner" element={<PartnerDashboard/>}/></Route></Route>
+    <Route element={<RoleRoute roles={['admin']}/> }><Route element={<DashboardShell kind="admin"/>}><Route path="/admin-dashboard" element={<AdminDashboard/>}/></Route></Route>
+    <Route element={<ProtectedRoute/>}>
+      <Route path="/cart" element={<CartPage/>}/>
+      <Route path="/favorites" element={<FavoritesPage/>}/>
+      <Route path="/account" element={<CustomerAccountPage/>}/>
+      <Route path="/orders" element={<OrdersPage/>}/>
+      <Route path="/orders/:id" element={<OrdersPage/>}/>
+    </Route>
+    <Route path="*" element={<Navigate to="/" replace/>}/>
+  </Routes></Suspense></AuthProvider></BrowserRouter>
 }

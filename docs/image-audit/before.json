@@ -1,0 +1,2093 @@
+{
+  "generated_at": "2026-12-01T14:16:38.268Z",
+  "database": "backend/foodrush-demo.sqlite3",
+  "read_only": true,
+  "counts": {
+    "restaurants": 10,
+    "dishes": 120,
+    "missing": 0,
+    "placeholders": 117
+  },
+  "records": [
+    {
+      "kind": "restaurant",
+      "id": 1,
+      "name": "Mango Tree Kitchen",
+      "image_url": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=1000&q=82",
+      "duplicate_count": 3,
+      "local_exists": null,
+      "problems": [
+        "unknown_license"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "restaurant",
+      "id": 2,
+      "name": "Pepper Coast Kitchen",
+      "image_url": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=1000&q=82",
+      "duplicate_count": 3,
+      "local_exists": null,
+      "problems": [
+        "unknown_license"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "restaurant",
+      "id": 3,
+      "name": "Lantern Wok",
+      "image_url": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1000&q=82",
+      "duplicate_count": 1,
+      "local_exists": null,
+      "problems": [
+        "unknown_license"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "restaurant",
+      "id": 4,
+      "name": "Little Napoli",
+      "image_url": "https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=1000&q=82",
+      "duplicate_count": 1,
+      "local_exists": null,
+      "problems": [
+        "unknown_license"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "restaurant",
+      "id": 5,
+      "name": "Bun & Beyond",
+      "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1000&q=82",
+      "duplicate_count": 1,
+      "local_exists": null,
+      "problems": [
+        "unknown_license"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "restaurant",
+      "id": 6,
+      "name": "Sora Sushi Bar",
+      "image_url": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=1000&q=82",
+      "duplicate_count": 1,
+      "local_exists": null,
+      "problems": [
+        "unknown_license"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "restaurant",
+      "id": 7,
+      "name": "The Dosa Room",
+      "image_url": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=1000&q=82",
+      "duplicate_count": 1,
+      "local_exists": null,
+      "problems": [
+        "unknown_license"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "restaurant",
+      "id": 8,
+      "name": "Greenhouse Salads",
+      "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=82",
+      "duplicate_count": 1,
+      "local_exists": null,
+      "problems": [
+        "unknown_license"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "restaurant",
+      "id": 9,
+      "name": "Mesa Lime",
+      "image_url": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=1000&q=82",
+      "duplicate_count": 1,
+      "local_exists": null,
+      "problems": [
+        "unknown_license"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "restaurant",
+      "id": 10,
+      "name": "Ember & Tandoor",
+      "image_url": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=1000&q=82",
+      "duplicate_count": 3,
+      "local_exists": null,
+      "problems": [
+        "unknown_license"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 1,
+      "name": "Paneer tikka",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 2,
+      "name": "Chicken tikka",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 3,
+      "name": "Tandoori mushroom",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 4,
+      "name": "Aloo chaat",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 5,
+      "name": "Butter chicken",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 6,
+      "name": "Palak paneer",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 7,
+      "name": "Chana masala",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 8,
+      "name": "Dal tadka",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 9,
+      "name": "Jeera rice",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 10,
+      "name": "Garlic naan",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 11,
+      "name": "Cucumber raita",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 12,
+      "name": "Mango lassi",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 13,
+      "name": "Appam pair",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 14,
+      "name": "Puttu and kadala",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 15,
+      "name": "Banana fritters",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 16,
+      "name": "Egg roast",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 17,
+      "name": "Kerala fish curry",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 18,
+      "name": "Chicken pepper roast",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 19,
+      "name": "Avial",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 20,
+      "name": "Vegetable stew",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 21,
+      "name": "Matta rice",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 22,
+      "name": "Malabar parotta",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 23,
+      "name": "Coconut thoran",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 24,
+      "name": "Palada payasam",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 25,
+      "name": "Vegetable wontons",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 26,
+      "name": "Chicken dumplings",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 27,
+      "name": "Chilli cottage cheese",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 28,
+      "name": "Sesame cucumber",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 29,
+      "name": "Kung pao chicken",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 30,
+      "name": "Garlic tofu",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 31,
+      "name": "Black pepper mushrooms",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 32,
+      "name": "Ginger fish",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 33,
+      "name": "Vegetable fried rice",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 34,
+      "name": "Egg fried rice",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 35,
+      "name": "Hakka noodles",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 36,
+      "name": "Chicken chilli noodles",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 37,
+      "name": "Tomato bruschetta",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 38,
+      "name": "Roasted potato wedges",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 39,
+      "name": "Caprese salad",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 40,
+      "name": "Mushroom crostini",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 41,
+      "name": "Margherita pizza",
+      "image_url": "https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=720&q=82",
+      "duplicate_count": 1,
+      "local_exists": null,
+      "problems": [
+        "unknown_license"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 42,
+      "name": "Garden pizza",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 43,
+      "name": "Chicken pesto pizza",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 44,
+      "name": "Garlic flatbread",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 45,
+      "name": "Penne arrabbiata",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 46,
+      "name": "Mushroom linguine",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 47,
+      "name": "Chicken ragu pasta",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 48,
+      "name": "Chocolate panna cotta",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 49,
+      "name": "Classic smash burger",
+      "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=720&q=82",
+      "duplicate_count": 1,
+      "local_exists": null,
+      "problems": [
+        "unknown_license"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 50,
+      "name": "Crispy garden burger",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 51,
+      "name": "Spiced chicken burger",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 52,
+      "name": "Mushroom melt",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 53,
+      "name": "Sea salt fries",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 54,
+      "name": "Paprika wedges",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 55,
+      "name": "Crunchy slaw",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 56,
+      "name": "Cheddar fries",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 57,
+      "name": "Lime soda",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 58,
+      "name": "Cold brew",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 59,
+      "name": "Chocolate shake",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 60,
+      "name": "Salted caramel sundae",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 61,
+      "name": "Avocado maki",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 62,
+      "name": "Cucumber maki",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 63,
+      "name": "Salmon maki",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 64,
+      "name": "Salted edamame",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 65,
+      "name": "Salmon poke bowl",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 66,
+      "name": "Teriyaki chicken bowl",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 67,
+      "name": "Sesame tofu bowl",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 68,
+      "name": "Mushroom donburi",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 69,
+      "name": "Ginger soba",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 70,
+      "name": "Chicken udon",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 71,
+      "name": "Cabbage sesame salad",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 72,
+      "name": "Miso soup",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 73,
+      "name": "Masala dosa",
+      "image_url": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=720&q=82",
+      "duplicate_count": 1,
+      "local_exists": null,
+      "problems": [
+        "unknown_license"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 74,
+      "name": "Onion dosa",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 75,
+      "name": "Ghee roast dosa",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 76,
+      "name": "Podi dosa",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 77,
+      "name": "Ghee podi idli",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 78,
+      "name": "Idli and sambar",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 79,
+      "name": "Medu vada",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 80,
+      "name": "Vegetable uttapam",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 81,
+      "name": "Lemon rice",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 82,
+      "name": "Curd rice",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 83,
+      "name": "Ven pongal",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 84,
+      "name": "Filter coffee",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 85,
+      "name": "Avocado crunch salad",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 86,
+      "name": "Beet and feta salad",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 87,
+      "name": "Herbed chickpea salad",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 88,
+      "name": "Grilled chicken salad",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 89,
+      "name": "Harvest grain bowl",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 90,
+      "name": "Lemon tofu bowl",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 91,
+      "name": "Smoky lentil bowl",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 92,
+      "name": "Yogurt chicken bowl",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 93,
+      "name": "Hummus and vegetables",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 94,
+      "name": "Tomato soup",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 95,
+      "name": "Apple yogurt cup",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 96,
+      "name": "Ginger lemonade",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 97,
+      "name": "Black bean tacos",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 98,
+      "name": "Grilled chicken tacos",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 99,
+      "name": "Mushroom tacos",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 100,
+      "name": "Paneer tacos",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 101,
+      "name": "Veg burrito bowl",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 102,
+      "name": "Chicken burrito",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 103,
+      "name": "Sweet potato bowl",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 104,
+      "name": "Cheese quesadilla",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 105,
+      "name": "Guacamole and chips",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 106,
+      "name": "Roasted corn cup",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 107,
+      "name": "Tomato salsa",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 108,
+      "name": "Cinnamon churros",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 109,
+      "name": "Amritsari fish",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 110,
+      "name": "Punjabi samosas",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 111,
+      "name": "Dahi papdi chaat",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 112,
+      "name": "Tandoori cauliflower",
+      "image_url": "/images/demo/starter.svg",
+      "duplicate_count": 38,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 113,
+      "name": "Sarson ka saag",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 114,
+      "name": "Rajma masala",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 115,
+      "name": "Kadai paneer",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 116,
+      "name": "Punjabi chicken curry",
+      "image_url": "/images/demo/main.svg",
+      "duplicate_count": 39,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 117,
+      "name": "Makki roti",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 118,
+      "name": "Amritsari kulcha",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 119,
+      "name": "Phirni",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    },
+    {
+      "kind": "dish",
+      "id": 120,
+      "name": "Sweet saffron lassi",
+      "image_url": "/images/demo/side.svg",
+      "duplicate_count": 40,
+      "local_exists": true,
+      "problems": [
+        "generic_placeholder"
+      ],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "unverified",
+      "decode": "unverified",
+      "react_stability": "unverified",
+      "dimensions": "unverified"
+    }
+  ]
+}

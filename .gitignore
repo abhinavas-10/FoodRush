@@ -2,24 +2,35 @@
 .env
 .env.*
 !.env.example
+!.env.*.example
 **/.env
 **/.env.*
 !**/.env.example
+!**/.env.*.example
 
 # Local runtimes, package installs, generated databases and build artifacts
 .venv/
 venv/
 env/
 **/.venv/
+**/.venv_old/
 **/venv/
 **/node_modules/
+**/.npm-cache/
 **/dist/
 **/build/
 **/coverage/
+*.tsbuildinfo
 **/__pycache__/
 **/*.py[cod]
 *.sqlite3
+*.sqlite3-*
 *.db
+*.db-*
+*.pem
+*.p12
+*.pfx
+*credentials*.json
 backend/media/
 backend/staticfiles/
 
@@ -30,3 +41,13 @@ backend/staticfiles/
 .cache/
 .DS_Store
 Thumbs.db
+frontend/test-results/
+frontend/playwright-report/
+
+# Local QA evidence and third-party design references
+docs/qa/qa-*.json
+docs/qa/security-*.json
+references/
+scripts/codeflow/
+scripts/generated-food-assets.json
+scripts/food-asset-refinements.json

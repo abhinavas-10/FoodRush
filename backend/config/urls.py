@@ -1,17 +1,31 @@
 from django.contrib import admin
 from django.urls import include, path
 from rest_framework.routers import DefaultRouter
-from rest_framework.decorators import api_view, permission_classes
-from rest_framework.permissions import IsAuthenticated
-from rest_framework.response import Response
-from rest_framework_simplejwt.views import TokenObtainPairView, TokenRefreshView
+from rest_framework_simplejwt.views import TokenRefreshView
+from apps.accounts.views import LoginView, LogoutView, RegisterView, CurrentUserView
+from apps.cart.views import CartView, CartLineView
+from apps.orders.views import OrderListCreateView, OrderDetailView, OrderReorderView
 from apps.restaurants.views import RestaurantViewSet
+from apps.restaurants.owner_views import OwnerSummaryView, OwnerAnalyticsView, OwnerRestaurantListView, OwnerRestaurantDetailView, OwnerCategoryListView, OwnerCategoryDetailView, OwnerMenuItemListView, OwnerMenuItemDetailView, OwnerOrderListView, OwnerOrderTransitionView
+from apps.restaurants.uploads import FoodImageUploadView, ReviewImageUploadView
+from apps.delivery.views import PartnerProfileView, PartnerAssignmentsView, PartnerAssignmentActionView, PartnerLocationView, SimulateDeliveryLocationView
+from apps.orders.views import OrderCancelView
+from apps.orders.admin_views import AdminSummaryView, AdminUsersView, AdminRestaurantsView, AdminOrdersView, AdminCategoriesView, AdminCommissionView, AdminActivityView, AdminAssignDeliveryView
+from apps.reviews.views import ReviewListCreateView, ReviewOwnerReplyView, ReviewReportView, ReviewModerationView
+from apps.payments.views import OrderPaymentView, PaymentVerifyView, PaymentWebhookView, PaymentSimulationView, PaymentFailureReportView, PaymentHistoryView
+from apps.notifications.views import NotificationsView, NotificationPreferenceView
+from apps.personalization.views import PreferencesView, FavoritesView, ViewedItemView, SavedAddressView, RecommendationsView, SimilarItemsView
+from apps.discovery.views import SearchView, SearchSuggestionsView, TrendingSearchesView, RecentSearchesView
+from apps.coupons.views import CouponPreviewView, AdminCouponsView
+from config.health import health_check
 router = DefaultRouter()
 router.register("restaurants", RestaurantViewSet, basename="restaurant")
 
-@api_view(["GET"])
-@permission_classes([IsAuthenticated])
-def current_user(request):
-    return Response({"id": request.user.id, "username": request.user.username, "email": request.user.email, "role": request.user.role})
-
-urlpatterns = [path("admin/", admin.site.urls), path("api/v1/auth/token/", TokenObtainPairView.as_view()), path("api/v1/auth/token/refresh/", TokenRefreshView.as_view()), path("api/v1/auth/me/", current_user), path("api/v1/", include(router.urls))]
+urlpatterns = [path("healthz/", health_check, name="health-check"), path("admin/", admin.site.urls), path("api/v1/auth/register/", RegisterView.as_view()), path("api/v1/auth/login/", LoginView.as_view()), path("api/v1/auth/logout/", LogoutView.as_view()), path("api/v1/auth/token/refresh/", TokenRefreshView.as_view()), path("api/v1/auth/me/", CurrentUserView.as_view()), path("api/v1/cart/", CartView.as_view()), path("api/v1/cart/items/", CartLineView.as_view()), path("api/v1/cart/items/<int:line_id>/", CartLineView.as_view()), path("api/v1/orders/", OrderListCreateView.as_view()), path("api/v1/orders/<int:pk>/", OrderDetailView.as_view()), path("api/v1/orders/<int:pk>/cancel/", OrderCancelView.as_view()),
+path("api/v1/owner/summary/", OwnerSummaryView.as_view()), path("api/v1/owner/analytics/", OwnerAnalyticsView.as_view()), path("api/v1/owner/restaurants/", OwnerRestaurantListView.as_view()), path("api/v1/owner/restaurants/<int:pk>/", OwnerRestaurantDetailView.as_view()), path("api/v1/owner/restaurants/<int:restaurant_id>/categories/", OwnerCategoryListView.as_view()), path("api/v1/owner/categories/<int:pk>/", OwnerCategoryDetailView.as_view()), path("api/v1/owner/menu-items/", OwnerMenuItemListView.as_view()), path("api/v1/owner/menu-items/<int:pk>/", OwnerMenuItemDetailView.as_view()), path("api/v1/owner/orders/", OwnerOrderListView.as_view()), path("api/v1/owner/orders/<int:pk>/transition/", OwnerOrderTransitionView.as_view()), path("api/v1/owner/images/", FoodImageUploadView.as_view()),
+path("api/v1/partner/profile/", PartnerProfileView.as_view()), path("api/v1/partner/location/", PartnerLocationView.as_view()), path("api/v1/partner/assignments/", PartnerAssignmentsView.as_view()), path("api/v1/partner/assignments/<int:assignment_id>/action/", PartnerAssignmentActionView.as_view()), path("api/v1/partner/assignments/<int:assignment_id>/simulate-location/", SimulateDeliveryLocationView.as_view()),
+path("api/v1/admin-dashboard/summary/",AdminSummaryView.as_view()),path("api/v1/admin-dashboard/users/",AdminUsersView.as_view()),path("api/v1/admin-dashboard/users/<int:pk>/",AdminUsersView.as_view()),path("api/v1/admin-dashboard/restaurants/",AdminRestaurantsView.as_view()),path("api/v1/admin-dashboard/restaurants/<int:pk>/",AdminRestaurantsView.as_view()),path("api/v1/admin-dashboard/orders/",AdminOrdersView.as_view()),path("api/v1/admin-dashboard/categories/",AdminCategoriesView.as_view()),path("api/v1/admin-dashboard/categories/<int:pk>/",AdminCategoriesView.as_view()),path("api/v1/admin-dashboard/commission/",AdminCommissionView.as_view()),path("api/v1/admin-dashboard/activity/",AdminActivityView.as_view()),path("api/v1/admin-dashboard/orders/<int:order_id>/assign/",AdminAssignDeliveryView.as_view()),path("api/v1/reviews/",ReviewListCreateView.as_view()),path("api/v1/reviews/images/",ReviewImageUploadView.as_view()),
+path("api/v1/orders/<int:pk>/reorder/",OrderReorderView.as_view()),path("api/v1/orders/<int:order_id>/payment/",OrderPaymentView.as_view()),path("api/v1/payments/verify/",PaymentVerifyView.as_view()),path("api/v1/payments/webhook/",PaymentWebhookView.as_view()),path("api/v1/payments/<int:payment_id>/simulate/",PaymentSimulationView.as_view()),path("api/v1/payments/<int:payment_id>/failed/",PaymentFailureReportView.as_view()),path("api/v1/payments/<int:payment_id>/",PaymentHistoryView.as_view()),path("api/v1/payments/",PaymentHistoryView.as_view()),
+path("api/v1/notifications/",NotificationsView.as_view()),path("api/v1/notifications/<int:pk>/",NotificationsView.as_view()),path("api/v1/notification-preferences/",NotificationPreferenceView.as_view()),path("api/v1/reviews/<int:pk>/reply/",ReviewOwnerReplyView.as_view()),path("api/v1/reviews/<int:pk>/report/",ReviewReportView.as_view()),path("api/v1/admin-dashboard/reviews/",ReviewModerationView.as_view()),path("api/v1/admin-dashboard/reviews/<int:pk>/",ReviewModerationView.as_view()),
+path("api/v1/recommendations/",RecommendationsView.as_view()),path("api/v1/menu-items/<int:item_id>/similar/",SimilarItemsView.as_view()),path("api/v1/search/",SearchView.as_view()),path("api/v1/search/suggestions/",SearchSuggestionsView.as_view()),path("api/v1/search/trending/",TrendingSearchesView.as_view()),path("api/v1/search/recent/",RecentSearchesView.as_view()),path("api/v1/customer/preferences/",PreferencesView.as_view()),path("api/v1/customer/favorites/",FavoritesView.as_view()),path("api/v1/customer/viewed-items/",ViewedItemView.as_view()),path("api/v1/customer/addresses/",SavedAddressView.as_view()),path("api/v1/coupons/preview/",CouponPreviewView.as_view()),path("api/v1/admin-dashboard/coupons/",AdminCouponsView.as_view()),path("api/v1/admin-dashboard/coupons/<int:pk>/",AdminCouponsView.as_view()),
+path("api/v1/", include(router.urls))]

@@ -1,0 +1,18 @@
+backend/apps/restaurants/owner_views.py
+backend/apps/restaurants/test_owner_dashboard.py
+backend/apps/reviews/tests.py
+backend/apps/reviews/views.py
+docs/qa/files-changed.txt
+docs/qa/qa-1796138054009.json
+docs/qa/qa-1796138153274.json
+docs/qa/qa-1796138203110.json
+docs/qa/qa-1796138388627.json
+docs/qa/README.md
+docs/qa/security-1796138274580.json
+docs/qa/security-1796138346973.json
+docs/qa/security-1796138489461.json
+scripts/qa-demo-journeys.cjs
+scripts/qa-demo-security.cjs
+
+Local runtime data: backend/foodrush-demo.sqlite3 (QA records; not reset)
+Regenerated build output: frontend/dist/

@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320">
+<defs><radialGradient id="linen"><stop stop-color="#ead0a5"/><stop offset="1" stop-color="#bd865b"/></radialGradient></defs>
+<path fill="url(#linen)" d="M0 0h480v320H0z"/><path d="M0 50h480M0 276h480" stroke="#f7dec0" opacity=".45" stroke-width="2"/>
+<circle cx="247" cy="166" r="122" fill="#73402b" opacity=".25"/><circle cx="240" cy="160" r="122" fill="#fff3d9"/><circle cx="240" cy="160" r="105" fill="#f3d9aa" stroke="#c69b70" stroke-width="2"/>
+<circle cx="240" cy="166" r="88" fill="#ad512a"/><path d="M173 165q27-46 67-30 33-33 66 18-5 27-30 39-63 26-103-27" fill="#eeb15e"/><path d="m190 157 27 14 25-25 28 21 19-14m-81 55 30-15 19 15" fill="none" stroke="#8b351e" stroke-width="9" stroke-linecap="round"/><path d="M237 125q-12-27 25-37 13 29-25 37m58 75q43-19 37 9-23 18-37-9" fill="#63814d"/>
+</svg>

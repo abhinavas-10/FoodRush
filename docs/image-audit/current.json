@@ -1,0 +1,2613 @@
+{
+  "generated_at": "2026-12-01T14:59:06.464Z",
+  "database": "backend/foodrush-demo.sqlite3",
+  "read_only": true,
+  "counts": {
+    "restaurants": 10,
+    "dishes": 120,
+    "missing": 0,
+    "placeholders": 0
+  },
+  "records": [
+    {
+      "kind": "restaurant",
+      "id": 1,
+      "name": "Mango Tree Kitchen",
+      "image_url": "/images/editorial/butter-chicken.jpg",
+      "duplicate_count": 2,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "restaurant",
+      "id": 2,
+      "name": "Pepper Coast Kitchen",
+      "image_url": "/images/dishes/kerala-fish-curry.jpg",
+      "duplicate_count": 2,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "restaurant",
+      "id": 3,
+      "name": "Lantern Wok",
+      "image_url": "/images/editorial/dumplings.jpg",
+      "duplicate_count": 2,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "restaurant",
+      "id": 4,
+      "name": "Little Napoli",
+      "image_url": "/images/editorial/pizza.jpg",
+      "duplicate_count": 2,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "restaurant",
+      "id": 5,
+      "name": "Bun & Beyond",
+      "image_url": "/images/editorial/burger.jpg",
+      "duplicate_count": 2,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "restaurant",
+      "id": 6,
+      "name": "Sora Sushi Bar",
+      "image_url": "/images/dishes/salmon-maki.jpg",
+      "duplicate_count": 2,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "restaurant",
+      "id": 7,
+      "name": "The Dosa Room",
+      "image_url": "/images/editorial/dosa.jpg",
+      "duplicate_count": 2,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "restaurant",
+      "id": 8,
+      "name": "Greenhouse Salads",
+      "image_url": "/images/dishes/avocado-crunch-salad.jpg",
+      "duplicate_count": 2,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "restaurant",
+      "id": 9,
+      "name": "Mesa Lime",
+      "image_url": "/images/dishes/black-bean-tacos.jpg",
+      "duplicate_count": 2,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "restaurant",
+      "id": 10,
+      "name": "Ember & Tandoor",
+      "image_url": "/images/editorial/paneer-tikka.jpg",
+      "duplicate_count": 2,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 1,
+      "name": "Paneer tikka",
+      "image_url": "/images/editorial/paneer-tikka.jpg",
+      "duplicate_count": 2,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 2,
+      "name": "Chicken tikka",
+      "image_url": "/images/editorial/chicken-tikka.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 3,
+      "name": "Tandoori mushroom",
+      "image_url": "/images/editorial/tandoori-mushroom.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 4,
+      "name": "Aloo chaat",
+      "image_url": "/images/editorial/aloo-chaat.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 5,
+      "name": "Butter chicken",
+      "image_url": "/images/editorial/butter-chicken.jpg",
+      "duplicate_count": 2,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 6,
+      "name": "Palak paneer",
+      "image_url": "/images/editorial/palak-paneer.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 7,
+      "name": "Chana masala",
+      "image_url": "/images/editorial/chana-masala.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 8,
+      "name": "Dal tadka",
+      "image_url": "/images/editorial/dal-tadka.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 9,
+      "name": "Jeera rice",
+      "image_url": "/images/dishes/jeera-rice.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 10,
+      "name": "Garlic naan",
+      "image_url": "/images/dishes/garlic-naan.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 11,
+      "name": "Cucumber raita",
+      "image_url": "/images/dishes/cucumber-raita.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 12,
+      "name": "Mango lassi",
+      "image_url": "/images/dishes/mango-lassi.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 13,
+      "name": "Appam pair",
+      "image_url": "/images/dishes/appam-pair.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 14,
+      "name": "Puttu and kadala",
+      "image_url": "/images/dishes/puttu-and-kadala-v2.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 15,
+      "name": "Banana fritters",
+      "image_url": "/images/dishes/banana-fritters.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 16,
+      "name": "Egg roast",
+      "image_url": "/images/dishes/egg-roast.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 17,
+      "name": "Kerala fish curry",
+      "image_url": "/images/dishes/kerala-fish-curry.jpg",
+      "duplicate_count": 2,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 18,
+      "name": "Chicken pepper roast",
+      "image_url": "/images/dishes/chicken-pepper-roast.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 19,
+      "name": "Avial",
+      "image_url": "/images/dishes/avial.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 20,
+      "name": "Vegetable stew",
+      "image_url": "/images/dishes/vegetable-stew-v2.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 21,
+      "name": "Matta rice",
+      "image_url": "/images/dishes/matta-rice.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 22,
+      "name": "Malabar parotta",
+      "image_url": "/images/dishes/malabar-parotta.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 23,
+      "name": "Coconut thoran",
+      "image_url": "/images/dishes/coconut-thoran.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 24,
+      "name": "Palada payasam",
+      "image_url": "/images/dishes/palada-payasam.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 25,
+      "name": "Vegetable wontons",
+      "image_url": "/images/dishes/vegetable-wontons.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 26,
+      "name": "Chicken dumplings",
+      "image_url": "/images/editorial/dumplings.jpg",
+      "duplicate_count": 2,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 27,
+      "name": "Chilli cottage cheese",
+      "image_url": "/images/dishes/chilli-cottage-cheese.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 28,
+      "name": "Sesame cucumber",
+      "image_url": "/images/dishes/sesame-cucumber.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 29,
+      "name": "Kung pao chicken",
+      "image_url": "/images/dishes/kung-pao-chicken.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 30,
+      "name": "Garlic tofu",
+      "image_url": "/images/dishes/garlic-tofu.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 31,
+      "name": "Black pepper mushrooms",
+      "image_url": "/images/dishes/black-pepper-mushrooms.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 32,
+      "name": "Ginger fish",
+      "image_url": "/images/dishes/ginger-fish.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 33,
+      "name": "Vegetable fried rice",
+      "image_url": "/images/dishes/vegetable-fried-rice.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 34,
+      "name": "Egg fried rice",
+      "image_url": "/images/dishes/egg-fried-rice.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 35,
+      "name": "Hakka noodles",
+      "image_url": "/images/editorial/noodles.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 36,
+      "name": "Chicken chilli noodles",
+      "image_url": "/images/dishes/chicken-chilli-noodles.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 37,
+      "name": "Tomato bruschetta",
+      "image_url": "/images/dishes/tomato-bruschetta.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 38,
+      "name": "Roasted potato wedges",
+      "image_url": "/images/dishes/roasted-potato-wedges.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 39,
+      "name": "Caprese salad",
+      "image_url": "/images/dishes/caprese-salad.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 40,
+      "name": "Mushroom crostini",
+      "image_url": "/images/dishes/mushroom-crostini.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 41,
+      "name": "Margherita pizza",
+      "image_url": "/images/editorial/pizza.jpg",
+      "duplicate_count": 2,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 42,
+      "name": "Garden pizza",
+      "image_url": "/images/dishes/garden-pizza.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 43,
+      "name": "Chicken pesto pizza",
+      "image_url": "/images/dishes/chicken-pesto-pizza.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 44,
+      "name": "Garlic flatbread",
+      "image_url": "/images/dishes/garlic-flatbread.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 45,
+      "name": "Penne arrabbiata",
+      "image_url": "/images/dishes/penne-arrabbiata.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 46,
+      "name": "Mushroom linguine",
+      "image_url": "/images/dishes/mushroom-linguine.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 47,
+      "name": "Chicken ragu pasta",
+      "image_url": "/images/dishes/chicken-ragu-pasta.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 48,
+      "name": "Chocolate panna cotta",
+      "image_url": "/images/editorial/dessert.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 49,
+      "name": "Classic smash burger",
+      "image_url": "/images/editorial/burger.jpg",
+      "duplicate_count": 2,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 50,
+      "name": "Crispy garden burger",
+      "image_url": "/images/dishes/crispy-garden-burger.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 51,
+      "name": "Spiced chicken burger",
+      "image_url": "/images/dishes/spiced-chicken-burger.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 52,
+      "name": "Mushroom melt",
+      "image_url": "/images/dishes/mushroom-melt-v2.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 53,
+      "name": "Sea salt fries",
+      "image_url": "/images/dishes/sea-salt-fries.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 54,
+      "name": "Paprika wedges",
+      "image_url": "/images/dishes/paprika-wedges.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 55,
+      "name": "Crunchy slaw",
+      "image_url": "/images/dishes/crunchy-slaw.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 56,
+      "name": "Cheddar fries",
+      "image_url": "/images/dishes/cheddar-fries.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 57,
+      "name": "Lime soda",
+      "image_url": "/images/dishes/lime-soda.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 58,
+      "name": "Cold brew",
+      "image_url": "/images/dishes/cold-brew.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 59,
+      "name": "Chocolate shake",
+      "image_url": "/images/dishes/chocolate-shake.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 60,
+      "name": "Salted caramel sundae",
+      "image_url": "/images/dishes/salted-caramel-sundae.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 61,
+      "name": "Avocado maki",
+      "image_url": "/images/dishes/avocado-maki.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 62,
+      "name": "Cucumber maki",
+      "image_url": "/images/dishes/cucumber-maki.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 63,
+      "name": "Salmon maki",
+      "image_url": "/images/dishes/salmon-maki.jpg",
+      "duplicate_count": 2,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 64,
+      "name": "Salted edamame",
+      "image_url": "/images/dishes/salted-edamame.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 65,
+      "name": "Salmon poke bowl",
+      "image_url": "/images/dishes/salmon-poke-bowl.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 66,
+      "name": "Teriyaki chicken bowl",
+      "image_url": "/images/dishes/teriyaki-chicken-bowl.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 67,
+      "name": "Sesame tofu bowl",
+      "image_url": "/images/dishes/sesame-tofu-bowl.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 68,
+      "name": "Mushroom donburi",
+      "image_url": "/images/dishes/mushroom-donburi.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 69,
+      "name": "Ginger soba",
+      "image_url": "/images/dishes/ginger-soba.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 70,
+      "name": "Chicken udon",
+      "image_url": "/images/dishes/chicken-udon.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 71,
+      "name": "Cabbage sesame salad",
+      "image_url": "/images/dishes/cabbage-sesame-salad.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 72,
+      "name": "Miso soup",
+      "image_url": "/images/dishes/miso-soup.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 73,
+      "name": "Masala dosa",
+      "image_url": "/images/editorial/dosa.jpg",
+      "duplicate_count": 2,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 74,
+      "name": "Onion dosa",
+      "image_url": "/images/dishes/onion-dosa.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 75,
+      "name": "Ghee roast dosa",
+      "image_url": "/images/dishes/ghee-roast-dosa.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 76,
+      "name": "Podi dosa",
+      "image_url": "/images/dishes/podi-dosa.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 77,
+      "name": "Ghee podi idli",
+      "image_url": "/images/dishes/ghee-podi-idli.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 78,
+      "name": "Idli and sambar",
+      "image_url": "/images/dishes/idli-and-sambar.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 79,
+      "name": "Medu vada",
+      "image_url": "/images/dishes/medu-vada.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 80,
+      "name": "Vegetable uttapam",
+      "image_url": "/images/dishes/vegetable-uttapam.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 81,
+      "name": "Lemon rice",
+      "image_url": "/images/dishes/lemon-rice.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 82,
+      "name": "Curd rice",
+      "image_url": "/images/dishes/curd-rice.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 83,
+      "name": "Ven pongal",
+      "image_url": "/images/dishes/ven-pongal.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 84,
+      "name": "Filter coffee",
+      "image_url": "/images/dishes/filter-coffee.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 85,
+      "name": "Avocado crunch salad",
+      "image_url": "/images/dishes/avocado-crunch-salad.jpg",
+      "duplicate_count": 2,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 86,
+      "name": "Beet and feta salad",
+      "image_url": "/images/dishes/beet-and-feta-salad.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 87,
+      "name": "Herbed chickpea salad",
+      "image_url": "/images/dishes/herbed-chickpea-salad.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 88,
+      "name": "Grilled chicken salad",
+      "image_url": "/images/dishes/grilled-chicken-salad.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 89,
+      "name": "Harvest grain bowl",
+      "image_url": "/images/dishes/harvest-grain-bowl.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 90,
+      "name": "Lemon tofu bowl",
+      "image_url": "/images/dishes/lemon-tofu-bowl.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 91,
+      "name": "Smoky lentil bowl",
+      "image_url": "/images/dishes/smoky-lentil-bowl.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 92,
+      "name": "Yogurt chicken bowl",
+      "image_url": "/images/dishes/yogurt-chicken-bowl.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 93,
+      "name": "Hummus and vegetables",
+      "image_url": "/images/dishes/hummus-and-vegetables.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 94,
+      "name": "Tomato soup",
+      "image_url": "/images/dishes/tomato-soup.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 95,
+      "name": "Apple yogurt cup",
+      "image_url": "/images/dishes/apple-yogurt-cup.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 96,
+      "name": "Ginger lemonade",
+      "image_url": "/images/dishes/ginger-lemonade.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 97,
+      "name": "Black bean tacos",
+      "image_url": "/images/dishes/black-bean-tacos.jpg",
+      "duplicate_count": 2,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 98,
+      "name": "Grilled chicken tacos",
+      "image_url": "/images/dishes/grilled-chicken-tacos.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 99,
+      "name": "Mushroom tacos",
+      "image_url": "/images/dishes/mushroom-tacos.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 100,
+      "name": "Paneer tacos",
+      "image_url": "/images/dishes/paneer-tacos.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 101,
+      "name": "Veg burrito bowl",
+      "image_url": "/images/dishes/veg-burrito-bowl.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 102,
+      "name": "Chicken burrito",
+      "image_url": "/images/dishes/chicken-burrito.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 103,
+      "name": "Sweet potato bowl",
+      "image_url": "/images/dishes/sweet-potato-bowl.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 104,
+      "name": "Cheese quesadilla",
+      "image_url": "/images/dishes/cheese-quesadilla.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 105,
+      "name": "Guacamole and chips",
+      "image_url": "/images/dishes/guacamole-and-chips.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 106,
+      "name": "Roasted corn cup",
+      "image_url": "/images/dishes/roasted-corn-cup.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 107,
+      "name": "Tomato salsa",
+      "image_url": "/images/dishes/tomato-salsa.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 108,
+      "name": "Cinnamon churros",
+      "image_url": "/images/dishes/cinnamon-churros.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 109,
+      "name": "Amritsari fish",
+      "image_url": "/images/dishes/amritsari-fish.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 110,
+      "name": "Punjabi samosas",
+      "image_url": "/images/dishes/punjabi-samosas.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 111,
+      "name": "Dahi papdi chaat",
+      "image_url": "/images/dishes/dahi-papdi-chaat.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 112,
+      "name": "Tandoori cauliflower",
+      "image_url": "/images/dishes/tandoori-cauliflower.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 113,
+      "name": "Sarson ka saag",
+      "image_url": "/images/dishes/sarson-ka-saag.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 114,
+      "name": "Rajma masala",
+      "image_url": "/images/dishes/rajma-masala.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 115,
+      "name": "Kadai paneer",
+      "image_url": "/images/dishes/kadai-paneer.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 116,
+      "name": "Punjabi chicken curry",
+      "image_url": "/images/dishes/punjabi-chicken-curry.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 117,
+      "name": "Makki roti",
+      "image_url": "/images/dishes/makki-roti.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 118,
+      "name": "Amritsari kulcha",
+      "image_url": "/images/dishes/amritsari-kulcha.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 119,
+      "name": "Phirni",
+      "image_url": "/images/dishes/phirni.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    },
+    {
+      "kind": "dish",
+      "id": 120,
+      "name": "Sweet saffron lassi",
+      "image_url": "/images/dishes/sweet-saffron-lassi.jpg",
+      "duplicate_count": 1,
+      "local_exists": true,
+      "problems": [],
+      "browser_retrieval": "unverified",
+      "content_accuracy": "contact_sheet_reviewed_2026-12-01",
+      "decode": true,
+      "react_stability": "unverified",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "format": "JPEG",
+      "provenance": "original AI-generated illustrative demo food; not actual venue photography",
+      "http_retrieval": 200
+    }
+  ]
+}
