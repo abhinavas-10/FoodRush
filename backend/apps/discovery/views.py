@@ -35,7 +35,10 @@ class SearchView(APIView):
             query=(query[:price.start()] + query[price.end():]).strip()
         vegan_requested="vegan" in query
         protein_requested=any(term in query for term in PROTEIN_TERMS)
-        if any(term in query for term in ("vegetarian","veg")): items=items.filter(is_vegetarian=True)
+        diet_match = re.search(r"\b(non[\s-]?veg(?:etarian)?|vegetarian|vegan|veg)\b", query)
+        if diet_match:
+            items = items.filter(is_vegetarian=not diet_match.group().startswith("non"))
+            query = (query[:diet_match.start()] + " " + query[diet_match.end():]).strip()
         cuisine=next((c for c in restaurants.values_list("cuisine",flat=True).distinct() if c.lower() in query),None)
         if cuisine:
             items=items.filter(category__restaurant__cuisine__iexact=cuisine);restaurants=restaurants.filter(cuisine__iexact=cuisine)

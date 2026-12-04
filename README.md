@@ -2,14 +2,20 @@
 
 FoodRush is an original mobile-first restaurant discovery and food delivery demo with customer ordering, role-based operations, private order updates, consent-based location sharing and notifications.
 
-**Online payment integration is postponed. FoodRush supports demo-only order placement without collecting real payments.** Checkout shows **Place Demo Order** and **Online Payment — Coming Soon**. The legacy `cash_on_delivery` API value preserves the existing order state machine; it does not indicate real cash collection in this demo. All payment mutation endpoints are disabled by `ONLINE_PAYMENTS_ENABLED = False`; no environment key enables them. Historical payment records remain readable. See [current frontend QA and continuation checklist](docs/qa/frontend-completion.md).
+**Online payment integration is postponed. FoodRush supports demo-only order placement without collecting real payments.** Checkout shows **Place Demo Order** and **Online Payment — Coming Soon**. The legacy `cash_on_delivery` API value preserves the existing order state machine; it does not indicate real cash collection in this demo. All payment mutation endpoints are disabled by `ONLINE_PAYMENTS_ENABLED = False`; no environment key enables them. Historical payment records remain readable. See the [current QA report](docs/QA_REPORT.md).
+
+[Live storefront](https://food-rush-mu.vercel.app/) · [API health](https://foodrush-api-uv6e.onrender.com/healthz/) · [Public catalog](https://foodrush-api-uv6e.onrender.com/api/v1/restaurants/)
+
+![FoodRush desktop homepage](docs/screenshots/portfolio-1440.png)
+
+[Mobile screenshot](docs/screenshots/portfolio-390.png) · [Architecture, ER diagram and interview guide](docs/INTERVIEW_GUIDE.md) · [QA results](docs/QA_REPORT.md) · [Deployment guide](docs/DEPLOYMENT_GUIDE.md) · [Production catalog import](docs/catalog-import.md)
 
 ## Stack and architecture
 
 - **Web:** React, TypeScript, Vite, Tailwind CSS, React Router, Leaflet, React Leaflet, Lucide. The UI uses the project’s local accessible components and FoodRush styles.
 - **API:** Python, Django, Django REST Framework, Simple JWT, Django Channels and Daphne.
 - **Data and events:** PostgreSQL or SQLite, Redis-backed Channels in multi-process use, in-memory Channels for local DEBUG without Redis.
-- **Django apps:** `accounts`, `restaurants`, `menu`, `cart`, `orders`, `delivery`, `reviews`, `notifications`, `payments`.
+- **Django apps:** `accounts`, `restaurants`, `menu`, `discovery`, `personalization`, `cart`, `coupons`, `orders`, `delivery`, `reviews`, `notifications`, `payments`.
 - **Images/maps:** optional Cloudinary uploads and responsive Cloudinary transforms; OpenStreetMap tiles with attribution. The drawn route is illustrative, not turn-by-turn routing.
 
 The current order, restaurant, cart, and delivery models remain the source of truth. Order events are published after database commit, and REST remains the fallback/source for refreshed order details. See [the system architecture](docs/architecture.md), [Phase 3 plan](docs/phase3-plan.md), and [Phase 4 plan](docs/phase4-plan.md).
@@ -68,11 +74,11 @@ The seed command accepts only the dedicated local SQLite path with DEBUG enabled
 
 ```cmd
 cd frontend
-npm install
+npm ci
 npm run check
 npm run build
 set VITE_API_BASE_URL=http://localhost:8001/api/v1
-npm run dev -- --port 5174 --strictPort --bypass-lock
+npm run dev -- --port 5174 --strictPort
 ```
 
 Open `http://localhost:5174` for the isolated demo. The Vite command above can run alongside an existing local FoodRush dev server.
@@ -105,7 +111,7 @@ Demo catalog images are original generated illustrative food assets stored local
 | Variable | Purpose |
 | --- | --- |
 | `SECRET_KEY`, `DEBUG`, `ALLOWED_HOSTS` | Django security and local mode. A real secret is required outside DEBUG. |
-| `DATABASE_URL` | SQLite default or local PostgreSQL connection. |
+| `DATABASE_URL` | PostgreSQL in production. The isolated demo overrides this setting with local SQLite. |
 | `REDIS_URL` | Redis channel layer; required when `DEBUG=false`. |
 | `CORS_ALLOWED_ORIGINS` | Trusted browser origins for HTTP and WebSocket requests. |
 | `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET` | **Razorpay Test Mode only** (`rzp_test_…` key ID). Keep in `backend/.env`; never add to React or Git. |
@@ -142,7 +148,7 @@ Connect to `/ws/orders/`. Send `{"type":"authenticate","token":"<access JWT>"}` 
 
 ## Payment, map, and notification notes
 
-- Payment methods are COD and Razorpay Test Mode. No real charges or refunds occur. A duplicate verified test capture triggers a test-mode refund request; signed refund webhooks reconcile it to `refunded`. A failed refund request is flagged for support review; there is no manual refund console.
+- Demo checkout uses the cash_on_delivery API value. Online payments are disabled. The test-mode adapter is retained for isolated regression tests.
 - Partner location is never requested without an explicit user action. Browser GPS updates are accepted only during that partner’s active delivery and are visible to that order’s customer. Delivery is cleared after completion or when the partner stops sharing.
 - Map tiles are served from OpenStreetMap’s standard tile endpoint with attribution. The client displays a straight-line illustrative route because road routing is not configured.
 - Notifications are persistent, user-scoped records with unread counts and preference controls, delivered live through the authenticated private channel group.
@@ -208,22 +214,6 @@ Customer APIs store explicit cuisine/diet/price preferences, restaurant/item fav
 | `POST /api/v1/reviews/{id}/reply/`, `POST /api/v1/reviews/{id}/report/`, `GET/PATCH /api/v1/admin-dashboard/reviews/` | Owner replies, customer reports and admin moderation. |
 | `GET /api/v1/owner/analytics/?since=YYYY-MM-DD&until=YYYY-MM-DD` | Owner-scoped business aggregates; `format=csv` exports the range. |
 
-### Dependencies and setup
+### Verification and limits
 
-Added backend requirements: `scikit-learn` and `rapidfuzz`. Pandas/NumPy were not added directly because these paths do not need dataframe or direct array APIs. There are no new environment variables. Schema additions across menu/orders/reviews and three new apps require additive local migrations. Django was unavailable here, so migrations were not generated. Once requirements are installed, generate and inspect migrations before applying them to a backed-up development database:
-
-```cmd
-cd backend
-py manage.py makemigrations accounts restaurants menu cart orders delivery reviews notifications payments personalization discovery coupons
-py manage.py makemigrations --check --dry-run
-py manage.py migrate
-py manage.py check
-py manage.py test apps.personalization apps.discovery apps.coupons apps.reviews apps.restaurants
-py manage.py test
-```
-
-Then run `npm install`, `npm run check`, and `npm run build` from `frontend`. Existing demo restaurant/menu data exercises cold-start, cuisine, vegetarian, and budget cases. `seed_intelligence_demo` optionally inserts clearly labelled delivered orders for `customer@foodrush.test` only when DEBUG=true; these demonstration records will appear in local recommendations and analytics and are not real business data.
-
-### Known limits and verification
-
-The current frontend includes customer favorites, preferences/address management, and delivered-order review submission, plus owner review replies. Django checks, migrations, automated backend tests, PostgreSQL/Redis integration, and live browser workflows still require local runtime verification. No recommendation accuracy, business uplift, or performance benchmark is claimed. Public customer review browsing and admin review moderation UI are not currently routed; APIs exist but are not represented as completed screens. Admin coupon controls expose basic creation and activation; advanced expiry, usage caps, restaurant scope, first-order, and free-delivery configuration remain limited in the UI. Owner menu creation accepts stock quantity, but stock editing and low-stock alerts need more UI. Search suggestion dropdown and location-aware trending remain future work.
+Use the [local test commands](docs/DEPLOYMENT_GUIDE.md) and [feature coverage matrix](docs/QA_REPORT.md). Checked-in Django migrations cover the existing models. PostgreSQL concurrency, hosted Redis delivery and cloud image uploads need independent integration verification.

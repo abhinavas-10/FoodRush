@@ -127,7 +127,7 @@ export default function DiningExperience({ restaurants, catalogLoading, children
         <div className="fr-container fr-table-layout">
           <div className="fr-table-intro">
             <span className="fr-kicker">Local kitchens. Delivered.</span>
-            <h1 id="fr-hero-title">Dinner<br />is <em>served.</em></h1>
+            <h1 id="fr-hero-title">Dinner<br /> is <em>served.</em></h1>
             <p>Choose a kitchen, spin through its dishes, and make the table yours.</p>
             {children}
           </div>

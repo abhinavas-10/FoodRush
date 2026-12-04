@@ -6,6 +6,32 @@ from apps.menu.models import MenuCategory, MenuItem
 from .models import Review
 
 class ReviewPermissionTests(APITestCase):
+    def test_public_reviews_follow_restaurant_and_moderation_visibility(self):
+        review = Review.objects.create(order=self.order, customer=self.customer,
+                                       restaurant=self.restaurant, rating=5)
+        listing = "/api/v1/reviews/"
+        for published, suspended, expected in [(True, False, 1), (False, False, 0), (True, True, 0)]:
+            with self.subTest(published=published, suspended=suspended):
+                self.restaurant.is_published = published
+                self.restaurant.is_suspended = suspended
+                self.restaurant.save(update_fields=["is_published", "is_suspended"])
+                response = self.client.get(listing, {"restaurant": self.restaurant.id})
+                self.assertEqual(response.status_code, 200)
+                self.assertEqual(response.data["count"], expected)
+                self.assertEqual(len(response.data["results"]), expected)
+
+        self.restaurant.is_suspended = False
+        self.restaurant.save(update_fields=["is_suspended"])
+        self.client.force_authenticate(self.other)
+        self.assertEqual(self.client.post(f"{listing}{review.id}/report/", {"reason": "Please review"}).status_code, 201)
+        admin = User.objects.create_user(username="qa-moderator", email="moderator@test.local", role=User.Role.ADMIN)
+        self.client.force_authenticate(admin)
+        queue = "/api/v1/admin-dashboard/reviews/"
+        self.assertEqual([row["id"] for row in self.client.get(queue).data], [review.id])
+        self.assertEqual(self.client.patch(f"{queue}{review.id}/", {"is_published": False}, format="json").status_code, 200)
+        self.client.force_authenticate(None)
+        self.assertEqual(self.client.get(listing).data["count"], 0)
+
     def test_anonymous_reply_is_rejected_before_review_lookup(self):
         response = self.client.post("/api/v1/reviews/1/reply/", {"body": "Unauthorized"}, format="json")
         self.assertEqual(response.status_code, 401)

@@ -5,6 +5,22 @@ from apps.orders.models import Order, OrderStatusHistory
 from .models import Restaurant
 
 class OwnerDashboardPermissionTests(APITestCase):
+    def test_image_decoder_accepts_valid_png_and_rejects_invalid_file(self):
+        from io import BytesIO
+        from django.core.files.uploadedfile import SimpleUploadedFile
+        from django.test import override_settings
+        from PIL import Image
+
+        png = BytesIO()
+        Image.new("RGB", (8, 8)).save(png, "PNG")
+        with override_settings(CLOUDINARY_CLOUD_NAME="", CLOUDINARY_API_KEY="", CLOUDINARY_API_SECRET=""):
+            for data, expected in ((png.getvalue(), "Cloudinary is not configured"), (b"invalid", "not a valid supported image")):
+                response = self.client.post("/api/v1/owner/images/", {
+                    "image": SimpleUploadedFile("dish.png", data, content_type="image/png")
+                }, format="multipart")
+                self.assertEqual(response.status_code, 400)
+                self.assertIn(expected, str(response.data["image"]))
+
     def setUp(self):
         self.owner=User.objects.create_user(username="owner",email="owner@test.local",password="SafePass!2026",role=User.Role.OWNER)
         self.other=User.objects.create_user(username="other-owner",email="other-owner@test.local",password="SafePass!2026",role=User.Role.OWNER)

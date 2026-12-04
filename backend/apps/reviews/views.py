@@ -16,7 +16,9 @@ from .serializers import ReviewSerializer
 class ReviewListCreateView(APIView):
     def get_permissions(self): return [IsCustomer()] if self.request.method=="POST" else [AllowAny()]
     def get(self,request):
-        qs=Review.objects.filter(is_published=True).select_related("customer","restaurant","menu_item").order_by("-created_at")
+        qs = Review.objects.filter(
+            is_published=True, restaurant__is_published=True, restaurant__is_suspended=False,
+        ).select_related("customer", "restaurant", "menu_item").order_by("-created_at")
         restaurant=request.query_params.get("restaurant");item=request.query_params.get("item");rating=request.query_params.get("rating");sort=request.query_params.get("sort","recent")
         if restaurant:qs=qs.filter(restaurant_id=restaurant)
         if item:qs=qs.filter(menu_item_id=item)

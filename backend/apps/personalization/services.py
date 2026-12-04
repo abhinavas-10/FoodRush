@@ -6,10 +6,15 @@ from apps.restaurants.models import Restaurant
 from .models import ViewedMenuItem
 from apps.menu.availability import item_is_scheduled_now
 
-def recommend_items(user=None, limit=12, restaurant_id=None):
-    items = list(MenuItem.objects.filter(is_available=True, category__is_active=True,
+def visible_items():
+    return MenuItem.objects.filter(
+        is_available=True, category__is_active=True,
         category__restaurant__is_published=True, category__restaurant__is_suspended=False,
-        category__restaurant__is_open=True).select_related("category__restaurant").order_by("id")[:500])
+    )
+
+
+def recommend_items(user=None, limit=12, restaurant_id=None):
+    items = list(visible_items().filter(category__restaurant__is_open=True).select_related("category__restaurant").order_by("id")[:500])
     items=[item for item in items if item_is_scheduled_now(item)]
     if restaurant_id:
         items = [i for i in items if i.category.restaurant_id == restaurant_id]
@@ -63,8 +68,7 @@ def recommend_items(user=None, limit=12, restaurant_id=None):
     return [item for _, item in ranked[:limit]]
 
 def similar_items(item, limit=8):
-    candidates = list(MenuItem.objects.filter(is_available=True, category__is_active=True,
-        category__restaurant__is_published=True, category__restaurant__is_open=True).exclude(pk=item.pk)
+    candidates = list(visible_items().filter(category__restaurant__is_open=True).exclude(pk=item.pk)
         .select_related("category__restaurant")[:300])
     candidates=[candidate for candidate in candidates if item_is_scheduled_now(candidate)]
     if not candidates: return []

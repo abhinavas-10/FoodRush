@@ -8,7 +8,7 @@ from apps.cart.permissions import IsCustomer
 from apps.menu.models import MenuItem
 from apps.restaurants.models import Restaurant
 from .models import CustomerPreference, FavoriteMenuItem, FavoriteRestaurant, SavedDeliveryAddress, ViewedMenuItem
-from .services import recommend_items, similar_items
+from .services import recommend_items, similar_items, visible_items
 
 class PreferenceSerializer(serializers.ModelSerializer):
     class Meta:
@@ -36,13 +36,18 @@ class PreferencesView(APIView):
 class FavoritesView(APIView):
     permission_classes=[IsCustomer]
     def get(self,request):
-        return Response({"restaurants":list(FavoriteRestaurant.objects.filter(user=request.user).select_related("restaurant").values("restaurant_id","restaurant__name","restaurant__slug","restaurant__image_url")),"items":list(FavoriteMenuItem.objects.filter(user=request.user).select_related("item").values("item_id","item__name","item__image_url"))})
+        restaurants = FavoriteRestaurant.objects.filter(user=request.user, restaurant__is_published=True, restaurant__is_suspended=False)
+        items = FavoriteMenuItem.objects.filter(user=request.user, item__in=visible_items())
+        return Response({
+            "restaurants": list(restaurants.values("restaurant_id", "restaurant__name", "restaurant__slug", "restaurant__image_url")),
+            "items": list(items.values("item_id", "item__name", "item__image_url")),
+        })
     def post(self,request):
         kind=request.data.get("kind"); ident=request.data.get("id")
         if kind=="restaurant":
             obj=get_object_or_404(Restaurant,pk=ident,is_published=True,is_suspended=False);FavoriteRestaurant.objects.get_or_create(user=request.user,restaurant=obj)
         elif kind=="item":
-            obj=get_object_or_404(MenuItem,pk=ident,is_available=True);FavoriteMenuItem.objects.get_or_create(user=request.user,item=obj)
+            obj=get_object_or_404(visible_items(),pk=ident);FavoriteMenuItem.objects.get_or_create(user=request.user,item=obj)
         else: return Response({"detail":"kind must be restaurant or item"},status=400)
         return Response(status=201)
     def delete(self,request):
@@ -56,7 +61,7 @@ class ViewedItemView(APIView):
     def post(self,request):
         ids=request.data.get("item_ids",[request.data.get("item_id")])
         if not isinstance(ids,list) or not ids or len(ids)>50:raise ValidationError({"item_ids":"Provide 1 to 50 item IDs."})
-        available=list(MenuItem.objects.filter(pk__in=ids,is_available=True))
+        available=list(visible_items().filter(pk__in=ids))
         if len({str(x) for x in ids})!=len(available):raise ValidationError({"item_ids":"One or more menu items are unavailable."})
         for item in available:ViewedMenuItem.objects.update_or_create(user=request.user,item=item)
         old=ViewedMenuItem.objects.filter(user=request.user).order_by("-viewed_at").values_list("pk",flat=True)[50:]
@@ -101,12 +106,12 @@ class RecommendationsView(APIView):
         def payload(rows):return [{"id":x.id,"name":x.name,"description":x.description,"image_url":x.image_url,"price":str(x.effective_price),"is_vegetarian":x.is_vegetarian,"dietary_tags":x.dietary_tags,"restaurant":x.category.restaurant.name,"restaurant_slug":x.category.restaurant.slug,"cuisine":x.category.restaurant.cuisine} for x in rows]
         personalized=payload(recommend_items(user=user,limit=limit))
         popular_ids=list(OrderLine.objects.filter(order__status=Order.Status.DELIVERED,menu_item__isnull=False).values("menu_item_id").annotate(units=Sum("quantity")).order_by("-units").values_list("menu_item_id",flat=True)[:limit])
-        available=MenuItem.objects.filter(is_available=True,category__is_active=True,category__restaurant__is_published=True,category__restaurant__is_open=True).select_related("category__restaurant")
+        available=visible_items().filter(category__restaurant__is_open=True).select_related("category__restaurant")
         trending_rows={x.id:x for x in available.filter(id__in=popular_ids)}
         trending=payload([trending_rows[x] for x in popular_ids if x in trending_rows and item_is_scheduled_now(trending_rows[x])])
         budget=payload([x for x in available.filter(Q(discount_price__lte=200)|Q(discount_price__isnull=True,price__lte=200)).order_by("price")[:limit*3] if item_is_scheduled_now(x)][:limit])
         if user:
-            purchased=list(OrderLine.objects.filter(order__customer=user,order__status=Order.Status.DELIVERED,menu_item__isnull=False).select_related("menu_item").order_by("-order__created_at")[:5])
+            purchased=list(OrderLine.objects.filter(order__customer=user,order__status=Order.Status.DELIVERED,menu_item__in=available).select_related("menu_item__category__restaurant").order_by("-order__created_at")[:5])
             previous=payload([line.menu_item for line in purchased if line.menu_item and line.menu_item.is_available])
             related=payload(similar_items(purchased[0].menu_item,limit) if purchased and purchased[0].menu_item else [])
         else:previous=[];related=[]
@@ -120,5 +125,5 @@ class RecommendationsView(APIView):
 class SimilarItemsView(APIView):
     permission_classes=[]
     def get(self,request,item_id):
-        item=get_object_or_404(MenuItem,pk=item_id,is_available=True)
+        item=get_object_or_404(visible_items(),pk=item_id)
         return Response([{"id":x.id,"name":x.name,"price":str(x.effective_price),"image_url":x.image_url,"restaurant":x.category.restaurant.name,"restaurant_slug":x.category.restaurant.slug} for x in similar_items(item)])

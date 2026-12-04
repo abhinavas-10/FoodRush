@@ -90,7 +90,7 @@ a.fr-restaurant-photo:hover > img { transform: scale(1.045); }
 .fr-store-footer .fr-container, .fr-store-footer nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; }
 .fr-store-footer a { color: #fff3e0; text-decoration: none; }
 
-@media (max-width: 1000px) {
+@media (max-width: 1150px) {
   .fr-toggle { display: grid; place-items: center; width: 44px; height: 44px; flex: none; }
   .fr-store-nav { display: none; position: absolute; z-index: 2; inset: 100% 0 auto; background: var(--shop-paper); border: 1px solid var(--shop-line); border-radius: 0 0 18px 18px; box-shadow: 0 16px 24px #58241416; padding: 10px 16px; }
   .fr-store-nav.is-open { display: grid; gap: 0; }
